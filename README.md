@@ -20,6 +20,7 @@ Fourth-year Computer Science student at Zagazig University (expected June 2027),
 | Project | What it is | Tools |
 |---|---|---|
 | **[Road Traffic Accidents Analysis](https://github.com/Ahmed-samir680/Road-Traffic-Accidents-Analysis)** (team project, NTI; original [team repo](https://github.com/R0zanAmr/NTI-Road-Traffic-Accidents)) | Egypt road injuries and deaths, 2022–2025, 4-page Power BI dashboard. **My part: the SQL analysis ([SQL file](https://github.com/Ahmed-samir680/Road-Traffic-Accidents-Analysis/blob/main/sql/road_accident_analysis.sql)).** | MySQL, Power BI, Pandas, Power Query |
+| **[Secure Messaging Application](https://github.com/Ahmed-samir680/Secure-Messaging-Application)** (team project, Cryptography course) | Python/Tkinter desktop chat where messages are encrypted with AES-256-GCM, passwords are hashed with PBKDF2, and tampering with a message is detected. | Python, Tkinter, SQLite, PyCryptodome |
 | **Excel Dashboards** | Financial and Sales/Profit dashboards with slicers | Excel, Power Query, PivotCharts |
 | **Power BI Practice Dashboards** | E-commerce sales and employee attrition | Power BI |
 
