@@ -19,7 +19,7 @@ Fourth-year Computer Science student at Zagazig University (expected June 2027),
 ## 📈 Featured work
 | Project | What it is | Tools |
 |---|---|---|
-| **[Road Traffic Accidents Analysis](https://github.com/Ahmed-samir680/NTI-Road-Traffic-Accidents)** (team project, NTI; fork of the [team repo](https://github.com/R0zanAmr/NTI-Road-Traffic-Accidents)) | Egypt road injuries and deaths, 2022–2025, 4-page Power BI dashboard. **My part: the SQL analysis ([SQL file](https://github.com/Ahmed-samir680/NTI-Road-Traffic-Accidents/blob/main/SQL/road_accident_analysis.sql)).** | MySQL, Power BI, Pandas, Power Query |
+| **[Road Traffic Accidents Analysis](https://github.com/Ahmed-samir680/Road-Traffic-Accidents-Analysis)** (team project, NTI; original [team repo](https://github.com/R0zanAmr/NTI-Road-Traffic-Accidents)) | Egypt road injuries and deaths, 2022–2025, 4-page Power BI dashboard. **My part: the SQL analysis ([SQL file](https://github.com/Ahmed-samir680/Road-Traffic-Accidents-Analysis/blob/main/sql/road_accident_analysis.sql)).** | MySQL, Power BI, Pandas, Power Query |
 | **Excel Dashboards** | Financial and Sales/Profit dashboards with slicers | Excel, Power Query, PivotCharts |
 | **Power BI Practice Dashboards** | E-commerce sales and employee attrition | Power BI |
 
