@@ -36,7 +36,7 @@ Fourth-year Computer Science student at Zagazig University (expected June 2027),
 
 ## 🎓 Training & Certificates
 - **NTI × ITIDA Data Analytics Summer Training**: 120 hours, 100% final score (Jul–Aug 2026)
-- **McKinsey.org Forward Program**: Foundational Skills (Oct–Dec 2026)
+- **McKinsey.org Forward Program**: Foundational Skills, completed 10 Dec 2026 ([verify on Credly](https://www.credly.com/badges/56952cc7-7699-44e9-9f94-9ff58ecadf79/public_url))
 - Link · eYouth: Business Intelligence and Data Analysis
 - HP LIFE: Data Science and Analytics
 - DeepLearning.AI: AI for Everyone · Google Cloud: Intro to Generative AI
