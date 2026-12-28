@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Content | Ahmed Samir</title>
+<meta content="cover" name="claude:viewport-fit-sides"/>
+<meta content="Illustrated beginner series by Ahmed Samir: Month 1 foundations and the Diasti series on buying a phone and a laptop." name="description"/>
+<meta content="#0B1020" name="theme-color"/>
+<meta content="website" property="og:type"/>
+<meta content="Content | Ahmed Samir" property="og:title"/>
+<meta content="https://ahmed-samir680.github.io/Ahmed-samir680/content.html" property="og:url"/>
+<link href="https://ahmed-samir680.github.io/Ahmed-samir680/content.html" rel="canonical"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="Illustrated beginner series: Month 1 foundations and the Diasti series on buying a phone and a laptop." property="og:description"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<script>try{if(localStorage.getItem("lang")==="ar"){var d=document.documentElement;d.lang="ar";d.dir="rtl"}}catch(e){}</script>
+<style>
+/* Layout: dark-first brand system (Midnight Navy, Electric Cyan, AI Violet, Cloud White). Left-aligned hero with the AS logo card, case files for projects, a certificates ledger grouped by topic. One bold move: the cyan-to-violet gradient. */
+:root{
+  --bg:#0B1020;
+  --surface:#121A30;
+  --ink:#F3F6FC;
+  --muted:#9AA6C0;
+  --line:#222C47;
+  --chip:#1A2340;
+  --accent:#20D9E8;
+  --g1:#20D9E8;
+  --g2:#8B7CFF;
+  --grad:linear-gradient(100deg,#20D9E8 0%,#8B7CFF 100%);
+  --btn-bg:linear-gradient(100deg,#20D9E8 0%,#8B7CFF 100%);
+  --btn-fg:#0B1020;
+  --band-bg:#060A15;
+  --band-fg:#F3F6FC;
+  --f-display:'Space Grotesk','Segoe UI',system-ui,sans-serif;
+  --f-body:'IBM Plex Sans Arabic','Segoe UI',system-ui,sans-serif;
+  --radius:8px;
+  color-scheme:dark;
+}
+:root[data-theme="light"]{
+  --bg:#F3F6FC; --surface:#FFFFFF; --ink:#0B1020; --muted:#4D5873; --line:#D5DCEB; --chip:#E7ECF7; --accent:#0A7C88;
+  --g1:#0A7C88; --g2:#5B4BDB;
+  --grad:linear-gradient(100deg,#20D9E8 0%,#8B7CFF 100%);
+  --btn-bg:#0B1020; --btn-fg:#F3F6FC; --band-bg:#0B1020; --band-fg:#F3F6FC;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+[hidden]{display:none!important}
+img,svg{max-width:100%}
+img{display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--f-display);margin:0;text-wrap:balance;letter-spacing:-0.015em;line-height:1.12}
+p{margin:0}
+ul,ol,dl,dd{margin:0;padding:0}
+li{list-style:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.wrap{max-width:1160px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.label{font-family:var(--f-display);font-size:.74rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.gtext{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+:root[data-theme="light"] .gtext{background:linear-gradient(100deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--f-display);font-weight:700;font-size:1.05rem;text-decoration:none;white-space:nowrap}
+.brand svg{width:34px;height:auto;flex:none}
+.nav{display:flex;gap:22px;overflow-x:auto;min-width:0;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{font-size:.9rem;color:var(--muted);text-decoration:none;white-space:nowrap;padding:6px 0}
+.nav a:hover{color:var(--ink)}
+
+.skip-link{position:fixed;top:8px;left:8px;z-index:100;padding:10px 14px;background:var(--surface);color:var(--ink);border:2px solid var(--accent);border-radius:8px;transform:translateY(-160%);text-decoration:none}
+.skip-link:focus{transform:translateY(0)}
+
+.visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.back-to-top{position:fixed;right:22px;bottom:22px;z-index:30;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:600 .88rem var(--f-display);text-decoration:none;box-shadow:0 8px 28px rgba(0,0,0,.18);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+.back-to-top.visible{opacity:1;visibility:visible;transform:translateY(0)}
+.back-to-top:hover{border-color:var(--accent)}
+@media(max-width:600px){.back-to-top{right:14px;bottom:14px}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);color:var(--ink);font-weight:500;font-size:.95rem;text-decoration:none;transition:border-color .15s,transform .15s}
+.btn:hover{border-color:var(--accent);transform:translateY(-1px)}
+.btn.primary{background:var(--btn-bg);color:var(--btn-fg);border-color:transparent;font-weight:600}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,64px);align-items:center;padding-block:clamp(40px,7vw,88px)}
+.eyebrow{font-family:var(--f-display);font-size:.8rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.hero h1{font-size:clamp(2.9rem,8vw,5.4rem);font-weight:700;margin-bottom:12px}
+.hero .sub{font-family:var(--f-display);font-size:clamp(1.05rem,2.2vw,1.4rem);font-weight:500;margin-bottom:22px}
+.lede{font-size:clamp(1.02rem,1.8vw,1.15rem);max-width:34em;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:36px}
+.facts{display:grid;max-width:34em;border-top:1px solid var(--line)}
+.facts div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-family:var(--f-display);font-size:.72rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+.facts dd{font-size:.95rem}
+
+/* portrait stage: large circle, orbit rings, floating skill chips, pointer tilt */
+.stage{position:relative;justify-self:center;width:100%;max-width:440px;aspect-ratio:1/1;--rx:0deg;--ry:0deg;--tx:0;--ty:0}
+.orbit{position:absolute;border-radius:50%;pointer-events:none}
+.orbit::after{content:"";position:absolute;top:-4px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%}
+.o1{inset:6%;border:1px solid rgba(32,217,232,.5);animation:spin 36s linear infinite}
+.o1::after{background:#20D9E8;box-shadow:0 0 10px #20D9E8}
+.o2{inset:0;border:1px dashed rgba(139,124,255,.55);animation:spin 64s linear infinite reverse}
+.o2::after{background:#8B7CFF;box-shadow:0 0 10px #8B7CFF}
+.photo{position:absolute;inset:13%;border-radius:50%;transform:perspective(900px) rotateX(var(--rx)) rotateY(var(--ry));transition:transform .18s ease-out;will-change:transform}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:50%;box-shadow:0 0 0 3px #8B7CFF,0 0 0 7px var(--bg),0 0 0 9px #20D9E8,0 20px 60px rgba(32,217,232,.2)}
+.fchip{position:absolute;display:grid;padding:8px 12px;border-radius:8px;background:rgba(11,16,32,.92);color:#F3F6FC;border:1px solid rgba(139,124,255,.55);font-family:var(--f-display);animation:floaty 5s ease-in-out infinite;transform:translate(calc(var(--tx)*16px),calc(var(--ty)*16px));transition:border-color .15s}
+.fchip b{font-size:.92rem;line-height:1.25}
+.fchip small{font-size:.7rem;line-height:1.25;color:#9AA6C0}
+.fchip:hover{border-color:#20D9E8}
+.f1{left:-2%;top:14%;animation-delay:-1s}
+.f2{right:-2%;top:30%;animation-delay:-2.5s}
+.f3{left:1%;bottom:14%;animation-delay:-4s}
+.badge-logo{position:absolute;right:11%;bottom:9%;width:62px;height:62px;border-radius:50%;background:#0B1020;border:2px solid #8B7CFF;display:grid;place-items:center}
+.badge-logo svg{width:34px;height:auto}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes floaty{50%{translate:0 -8px}}
+
+/* sections */
+.sec{padding-block:clamp(48px,8vw,96px);border-top:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:36px}
+.sec-head h2{font-size:clamp(1.9rem,4.2vw,2.8rem);font-weight:700}
+.sec-head p{color:var(--muted);max-width:36em}
+
+/* cases */
+.case{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,3vw,36px);margin-bottom:28px}
+.case-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;align-items:flex-end;margin-bottom:26px}
+.case-head h3{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:700;margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips li{font-family:var(--f-display);font-size:.78rem;font-weight:500;background:var(--chip);border-radius:4px;padding:5px 10px}
+.case-body{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,48px);align-items:start}
+.case-text{display:grid;gap:18px;min-width:0}
+.case-text p{max-width:38em}
+.case-text h4{font-size:.74rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:6px 0 -6px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius)}
+table{border-collapse:collapse;width:100%;font-size:.92rem;font-variant-numeric:tabular-nums}
+th,td{padding:10px 14px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-family:var(--f-display);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:500}
+tr:last-child td{border-bottom:0}
+td.up{font-family:var(--f-display);font-weight:600}
+.hl{background:linear-gradient(transparent 62%,rgba(139,124,255,.55) 62% 94%,transparent 94%);padding:0 4px}
+.finds{display:grid;gap:10px}
+.finds li{position:relative;padding-left:18px;font-size:.95rem}
+.finds li::before{content:"";position:absolute;left:0;top:.75em;width:9px;height:3px;border-radius:2px;background:var(--grad)}
+.fine{font-size:.82rem;color:var(--muted)}
+.link{display:inline-block;font-weight:500;color:var(--accent);text-underline-offset:3px}
+
+/* viewer */
+.viewer{min-width:0}
+.tabs{display:flex;flex-wrap:wrap;gap:4px 18px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.tabs button{font-family:var(--f-display);font-size:.78rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;background:none;border:0;border-bottom:2px solid transparent;color:var(--muted);padding:10px 0;margin-bottom:-1px;cursor:pointer;min-height:44px}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.shot{margin:0}
+.zoom{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:4px;background:var(--chip);cursor:zoom-in;overflow:hidden}
+.zoom img{width:100%;height:auto}
+.shot figcaption{margin-top:12px;font-size:.9rem;color:var(--muted);max-width:44em}
+.shot figcaption strong{color:var(--ink);font-weight:600}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,32px)}
+.case-intro{max-width:44em;margin-bottom:24px}
+
+/* skills */
+.skill-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 48px}
+.skill-cols h3{font-size:1.2rem;margin-bottom:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags li{font-family:var(--f-display);font-size:.85rem;font-weight:500;border:1px solid var(--line);background:var(--surface);border-radius:4px;padding:6px 11px}
+.xl-note{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 24px}
+.xl-note p{font-size:.88rem;color:var(--muted)}
+
+/* help */
+.help{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+.help li{padding:22px 24px 22px 0;border-bottom:1px solid var(--line)}
+.help h3{font-size:1.15rem;margin-bottom:6px}
+.help p{font-size:.95rem;color:var(--muted);max-width:30em}
+
+/* certificates */
+.feature{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px 40px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,3.5vw,36px);margin-bottom:40px;position:relative;overflow:hidden}
+.feature::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--grad)}
+.feature h3{font-size:clamp(1.5rem,3vw,2rem);margin:8px 0 8px}
+.feature p{color:var(--muted);max-width:34em;font-size:.95rem}
+.fstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.fstats div{padding:16px 14px;border-right:1px solid var(--line)}
+.fstats div:last-child{border-right:0}
+.fstats b{display:block;font-family:var(--f-display);font-size:1.5rem;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+.fstats span{font-size:.78rem;color:var(--muted)}
+.cgroup{margin-bottom:44px}
+.cgroup>h3{font-size:1.3rem;margin-bottom:6px}
+.cgroup>p{color:var(--muted);font-size:.92rem;margin-bottom:16px}
+.certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;border-top:1px solid var(--line)}
+.cert{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line);align-items:start}
+.tile{width:64px;height:64px;border-radius:6px;background:var(--chip);border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}
+.tile img{width:100%;height:100%;object-fit:contain;padding:4px}
+.tile span{font-family:var(--f-display);font-weight:700;font-size:.95rem;letter-spacing:.02em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+:root[data-theme="light"] .tile span{background:linear-gradient(100deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text}
+.issuer{font-family:var(--f-display);font-size:.72rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.cert h4{font-size:1.05rem;font-weight:600;margin:2px 0 4px;letter-spacing:-0.01em}
+.meta{font-size:.85rem;color:var(--muted)}
+.meta a{color:var(--accent);text-underline-offset:3px}
+.code{font-family:var(--f-display);letter-spacing:.02em}
+
+/* timeline */
+.timeline{display:grid;border-top:1px solid var(--line)}
+.timeline>li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:8px 32px;padding:24px 0;border-bottom:1px solid var(--line)}
+.when{font-family:var(--f-display);font-size:.88rem;font-weight:500;color:var(--accent);padding-top:5px}
+.timeline h3{font-size:1.3rem;margin-bottom:6px}
+.timeline p{color:var(--muted);max-width:44em;font-size:.95rem}
+
+/* contact */
+.contact{background:var(--band-bg);color:var(--band-fg)}
+.contact .wrap{padding-block:clamp(56px,9vw,104px)}
+.contact h2{font-size:clamp(2rem,5vw,3.4rem);font-weight:700;margin-bottom:16px}
+.contact p{max-width:34em;opacity:.82;margin-bottom:28px}
+.contact .btn{background:transparent;color:var(--band-fg);border-color:rgba(243,246,252,.35)}
+.contact .btn.primary{background:linear-gradient(100deg,#20D9E8 0%,#8B7CFF 100%);color:#0B1020;border-color:transparent}
+.urls{margin-top:24px;display:grid;gap:4px;font-size:.85rem;opacity:.75;overflow-wrap:anywhere}
+.foot{margin-top:56px;padding-top:20px;border-top:1px solid rgba(243,246,252,.2);font-size:.82rem;opacity:.7}
+
+/* lightbox */
+.lightbox{position:fixed;inset:0;z-index:50;background:rgba(6,10,14,.94);display:flex;flex-direction:column;padding:max(12px,env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) max(12px,env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px))}
+.lb-close{align-self:flex-end;font:inherit;font-weight:500;min-height:44px;padding:0 18px;border-radius:var(--radius);border:1px solid #fff;background:transparent;color:#fff;cursor:pointer;margin-bottom:10px}
+.lb-scroll{flex:1;min-height:0;overflow:auto}
+.lb-scroll img{width:auto;max-width:100%;height:auto;max-height:calc(100vh - 110px);object-fit:contain;margin:0 auto;border-radius:4px}
+.lb-scroll.certview img{max-height:calc(100vh - 150px)}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:minmax(0,1fr)}
+  .stage{order:-1;max-width:330px}
+  .sec-head{grid-template-columns:minmax(0,1fr)}
+  .case-body{grid-template-columns:minmax(0,1fr)}
+  .viewer{order:-1}
+  .skill-cols,.help,.certs{grid-template-columns:minmax(0,1fr)}
+  .xl-note{grid-template-columns:minmax(0,1fr)}
+  .feature{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  .pair{grid-template-columns:minmax(0,1fr)}
+  .facts div{grid-template-columns:minmax(0,1fr);gap:2px}
+  .timeline>li{grid-template-columns:minmax(0,1fr)}
+  .nav{gap:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  .orbit,.fchip{animation:none!important}
+  .photo{transform:none!important}
+  .fchip{transform:none!important}
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+
+
+
+/* v3 additions: section numbers, about, experience, metrics, certificate wall */
+.secnum{font-family:var(--f-display);font-size:.78rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.ar{font-family:var(--f-body);font-size:clamp(1.15rem,2.4vw,1.5rem);color:var(--muted);margin-bottom:14px;text-align:left;font-weight:500}
+.social{display:flex;flex-wrap:wrap;gap:8px;margin:-12px 0 32px}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:999px;font-size:.88rem;text-decoration:none;color:var(--ink);background:var(--surface);transition:border-color .15s}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--grad)}
+.pill:hover{border-color:var(--accent)}
+
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px clamp(32px,6vw,72px);margin-bottom:40px}
+.about p{max-width:36em}
+.about .facts{max-width:none}
+.focus{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.focus li{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.focus .label{display:block;margin-bottom:10px;color:var(--accent)}
+.focus h3{font-size:1.1rem;margin-bottom:8px}
+.focus p{font-size:.9rem;color:var(--muted)}
+
+.sub-h{font-size:1.3rem;margin:44px 0 14px}
+.bul{display:grid;gap:6px;margin-top:10px}
+.bul li{position:relative;padding-left:16px;font-size:.92rem;color:var(--muted);max-width:46em}
+.bul li::before{content:"";position:absolute;left:0;top:.8em;width:7px;height:2px;background:var(--accent)}
+.badge-link{display:inline-block;margin-top:14px}
+.badge-link img{width:76px;height:76px;border-radius:16px;transition:transform .25s}
+.badge-link:hover img{transform:scale(1.06) rotate(-3deg)}
+.status{display:inline-block;margin-left:8px;font-family:var(--f-display);font-size:.7rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);border-radius:3px;padding:2px 7px;color:var(--muted);vertical-align:middle}
+
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:var(--radius);margin-bottom:26px;overflow:hidden}
+.metrics div{padding:14px 18px;border-right:1px solid var(--line)}
+.metrics div:last-child{border-right:0}
+.metrics b{display:block;font-family:var(--f-display);font-size:clamp(1.3rem,3vw,1.8rem);font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+.metrics span{font-size:.8rem;color:var(--muted)}
+
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.ccard{display:flex;flex-direction:column;width:100%;height:100%;text-align:left;font:inherit;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:0;overflow:hidden;cursor:pointer;transition:border-color .15s,transform .15s}
+.ccard:hover{border-color:var(--accent);transform:translateY(-2px)}
+.thumb{display:block;aspect-ratio:4/3;background:#fff;border-bottom:1px solid var(--line);overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.cbody{display:grid;gap:3px;padding:14px 16px 16px;min-width:0}
+.cbody strong{font-family:var(--f-display);font-size:1rem;font-weight:600;line-height:1.25;letter-spacing:-0.01em}
+.cbody .meta{font-size:.82rem}
+.tapnote{font-size:.85rem;color:var(--muted);margin:-18px 0 28px}
+.feature .btn{margin-top:18px}
+
+.lb-cap{color:#F3F6FC;padding:10px 2px 12px;display:grid;gap:2px}
+.lb-cap strong{font-family:var(--f-display);font-size:1.05rem}
+.lb-cap span{font-size:.88rem;opacity:.8}
+.lb-cap a{color:#20D9E8}
+.lb-scroll.certview img{width:100%;max-width:1100px;margin:0 auto}
+.fstats span{display:block;line-height:1.4}
+
+@media (max-width:900px){
+  .about{grid-template-columns:minmax(0,1fr)}
+  .focus{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){
+  .focus{grid-template-columns:minmax(0,1fr)}
+  .metrics{grid-template-columns:minmax(0,1fr)}
+  .metrics div{border-right:0;border-bottom:1px solid var(--line)}
+  .metrics div:last-child{border-bottom:0}
+}
+
+/* review update */
+.herotags{margin:-6px 0 28px}
+.chips li.tr,.tags li.tr{color:var(--muted);background:transparent;border-style:dashed}
+.skill-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 48px}
+.skill-groups h3{font-size:1.2rem;margin-bottom:14px}
+.skill-note{margin-top:24px;max-width:46em}
+.learning{margin-top:32px;padding-top:20px;border-top:1px solid var(--line)}
+.learning .finds{margin-top:12px}
+.projfacts{max-width:none;margin-top:4px}
+.projfacts div{grid-template-columns:130px minmax(0,1fr)}
+.metrics.m2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.metrics.m1{grid-template-columns:minmax(0,1fr);max-width:340px}
+.about-text{display:grid;gap:14px;align-content:start}
+@media (max-width:760px){.skill-groups{grid-template-columns:minmax(0,1fr)}.projfacts div{grid-template-columns:100px minmax(0,1fr)}}
+
+/* content section */
+.cgrid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.ccase{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2.5vw,28px);min-width:0}
+.ccase h3{margin:4px 0 8px}
+.series{margin:8px 0 0;font-size:1.15rem;font-weight:700;color:var(--accent)}
+.cstrip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 12px;margin-top:14px}
+.cs-slide{flex:0 0 132px;scroll-snap-align:start;border:1px solid var(--line);border-radius:var(--radius);padding:0;background:var(--surface);cursor:pointer;overflow:hidden;transition:border-color .15s,transform .15s}
+.cs-slide:hover,.cs-slide:focus-visible{border-color:var(--accent);transform:translateY(-2px)}
+.cs-slide img{display:block;width:100%;height:auto}
+.clb{position:fixed;inset:0;z-index:9999;background:#060A15;display:flex;flex-direction:column;align-items:center;padding:14px;gap:10px}
+.clb[hidden]{display:none}
+.clb-top strong{min-width:0;flex:1}#clbCount{white-space:nowrap;direction:ltr;unicode-bidi:isolate!important}.clb-top{display:flex;width:100%;max-width:760px;justify-content:space-between;align-items:center;gap:12px;color:#F3F6FC}
+.clb-close{font:inherit;color:#F3F6FC;background:transparent;border:1px solid #F3F6FC;border-radius:var(--radius);padding:6px 16px;cursor:pointer}
+.clb-stage{flex:1;min-height:0;display:flex;align-items:center;gap:10px;width:100%;max-width:900px;justify-content:center}
+.clb-stage img{max-height:100%;max-width:min(100%,640px);width:auto;height:auto;object-fit:contain;border-radius:6px}
+.clb-nav{flex:0 0 auto;width:44px;height:44px;border-radius:50%;border:1px solid #F3F6FC;background:transparent;color:#F3F6FC;font-size:1.6rem;line-height:1;cursor:pointer}
+.clb-nav:disabled{opacity:.3;cursor:default}
+html[dir="rtl"] .clb-nav span{display:inline-block;transform:scaleX(-1)}
+@media (max-width:860px){.cgrid2{grid-template-columns:minmax(0,1fr)}.clb-nav{position:absolute;bottom:18px;z-index:2}#clbPrev{left:18px}#clbNext{right:18px}.clb-stage{padding-bottom:60px}}
+
+/* language switch + Arabic / RTL */
+.top-in{gap:16px}
+.lang-btn{flex:none;font:inherit;font-weight:600;font-size:.85rem;min-height:36px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer;transition:border-color .2s,transform .2s}
+.lang-btn:hover{border-color:var(--accent);transform:translateY(-1px)}
+html[lang="ar"]{--f-display:'IBM Plex Sans Arabic','Segoe UI',system-ui,sans-serif}
+html[lang="ar"] body{line-height:1.85}
+html[lang="ar"] *{letter-spacing:0!important;text-transform:none!important}
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3{line-height:1.3}
+html[dir="rtl"] .skip-link{left:auto;right:8px}
+html[dir="rtl"] .back-to-top{right:auto;left:22px}
+@media(max-width:600px){html[dir="rtl"] .back-to-top{right:auto;left:14px}}
+html[dir="rtl"] th,html[dir="rtl"] td{text-align:left}
+html[dir="rtl"] th:first-child,html[dir="rtl"] td:first-child{text-align:right}
+html[dir="rtl"] td.up .hl,html[dir="rtl"] .metrics b,html[dir="rtl"] .fstats b,html[dir="rtl"] .cbody .meta{unicode-bidi:plaintext}
+html[dir="rtl"] .metrics b,html[dir="rtl"] .fstats b{text-align:right}
+html[dir="rtl"] .finds li{padding-left:0;padding-right:18px}
+html[dir="rtl"] .finds li::before{left:auto;right:0}
+html[dir="rtl"] .bul li{padding-left:0;padding-right:16px}
+html[dir="rtl"] .bul li::before{left:auto;right:0}
+html[dir="rtl"] .feature::before{left:auto;right:0}
+html[dir="rtl"] .fstats div,html[dir="rtl"] .metrics div{border-right:0;border-left:1px solid var(--line)}
+html[dir="rtl"] .fstats div:last-child,html[dir="rtl"] .metrics div:last-child{border-left:0}
+@media(max-width:600px){html[dir="rtl"] .metrics div{border-left:0;border-bottom:1px solid var(--line)}html[dir="rtl"] .metrics div:last-child{border-bottom:0}}
+html[dir="rtl"] .status{margin-left:0;margin-right:8px}
+html[dir="rtl"] .ccard{text-align:right}
+html[dir="rtl"] .cbody strong,html[dir="rtl"] .cbody .issuer{unicode-bidi:plaintext;text-align:right}
+html[dir="rtl"] .ar{text-align:right}
+html[dir="rtl"] .f1{left:auto;right:-2%}
+html[dir="rtl"] .f2{right:auto;left:-2%}
+html[dir="rtl"] .f3{left:auto;right:1%}
+html[dir="rtl"] .badge-logo{right:auto;left:11%}
+
+.fmonth{margin-bottom:36px}
+.fmonth .metrics.m4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.weeks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+.week h4{margin:2px 0 8px;font-size:1rem}
+@media (max-width:980px){.weeks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.weeks{grid-template-columns:minmax(0,1fr)}.fmonth .metrics.m4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.cgrid2.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:1100px){.cgrid2.c3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.cgrid2.c3{grid-template-columns:minmax(0,1fr)}}
+
+.cgrid2 .ccase{display:flex;flex-direction:column}
+.cgrid2 .ccase .cstrip{margin-top:auto;padding-top:14px}
+.cgrid2 .ccase .cta{flex-wrap:wrap}
+.backrow{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;padding-top:28px}.backrow a{color:var(--accent);text-decoration:none;font-weight:500}.backrow a:hover{text-decoration:underline}</style>
+</head>
+<body>
+<svg aria-hidden="true" focusable="false" height="0" style="position:absolute" width="0">
+<defs>
+<lineargradient id="lg" x1="0" x2="1" y1="1" y2="0">
+<stop offset="0" stop-color="#20D9E8"></stop>
+<stop offset=".55" stop-color="#3B82F6"></stop>
+<stop offset="1" stop-color="#8B7CFF"></stop>
+</lineargradient>
+</defs>
+<symbol id="as-logo" viewbox="0 0 124 100">
+<path d="M10 90 L45 14 L80 90" fill="none" stroke="url(#lg)" stroke-linecap="round" stroke-linejoin="round" stroke-width="14"></path>
+<rect fill="url(#lg)" height="16" rx="2" width="6" x="36" y="66"></rect>
+<rect fill="url(#lg)" height="26" rx="2" width="6" x="46" y="56"></rect>
+<rect fill="url(#lg)" height="12" rx="2" width="6" x="56" y="70"></rect>
+<path d="M114 30 C108 18 86 18 86 34 C86 50 114 46 114 64 C114 82 92 82 82 70" fill="none" stroke="url(#lg)" stroke-linecap="round" stroke-width="12"></path>
+</symbol>
+</svg>
+<a class="skip-link" data-i="0" href="#main-content">Skip to content</a>
+<header class="top">
+<div class="wrap top-in">
+<a aria-label="Ahmed Samir, back to the portfolio" class="brand" href="index.html">
+<svg aria-label="AS logo" role="img" viewbox="0 0 124 100"><use href="#as-logo"></use></svg>
+<span data-i="1">Ahmed Samir</span>
+</a>
+<nav aria-label="Sections" class="nav">
+<a data-i="510" href="index.html">Home</a>
+<a data-i="5" href="index.html#projects">Projects</a>
+<a data-i="6" href="index.html#certificates">Certificates</a>
+<a data-i="7" href="#top" aria-current="page">Content</a>
+<a data-i="8" href="index.html#contact">Contact</a>
+</nav>
+<button class="lang-btn" id="langBtn" type="button" lang="ar" aria-label="التبديل إلى العربية">عربي</button>
+</div>
+</header>
+<main id="top" tabindex="-1"><span class="visually-hidden" id="main-content"></span>
+<div class="wrap backrow"><a href="index.html" data-i="511">Back to portfolio</a></div>
+<section class="wrap" id="content">
+<div class="sec-head">
+<div><p class="secnum" data-i="333">06 · Content</p><h2 data-i="334">Teaching what I learn</h2></div>
+<div>
+<p data-i="335">A beginner series in Arabic on Instagram. Month 1 covers 12 posts and 96 concepts, from what a computer is to what code is, with no prior knowledge assumed.</p>
+<p class="series ar" dir="rtl" lang="ar">ما لا يسع المبرمج جهله</p>
+</div>
+</div>
+<article class="case fmonth">
+<p class="label" data-i="381">Series · Month 1</p>
+<h3 data-i="382">Foundations: before you write your first line of code</h3>
+<div class="metrics m4">
+<div><b>12</b><span data-i="383">posts</span></div>
+<div><b>96</b><span data-i="384">concepts explained</span></div>
+<div><b>4</b><span data-i="385">weeks</span></div>
+<div><b>10</b><span data-i="386">slides per post</span></div>
+</div>
+<p data-i="387">Each post has a cover, eight concepts and a closing call to action. Every concept is explained three ways: a very simple definition, an example from daily life, and how it relates to programming.</p>
+<div class="weeks"><div class="week"><p class="label" data-i="364">Week 1</p><h4 data-i="365">Computer, hardware, software</h4><ul class="finds"><li data-i="361">What is a computer?</li><li data-i="362">Computer components</li><li data-i="363">Software and operating systems</li></ul></div><div class="week"><p class="label" data-i="369">Week 2</p><h4 data-i="370">Files, data, internet</h4><ul class="finds"><li data-i="366">Files and folders</li><li data-i="367">What is data?</li><li data-i="368">The internet from zero</li></ul></div><div class="week"><p class="label" data-i="374">Week 3</p><h4 data-i="375">Web, apps, behind the scenes</h4><ul class="finds"><li data-i="371">The web and websites</li><li data-i="372">Apps and programs</li><li data-i="373">How apps work behind the scenes</li></ul></div><div class="week"><p class="label" data-i="379">Week 4</p><h4 data-i="380">Programming, thinking, code basics</h4><ul class="finds"><li data-i="376">What is programming?</li><li data-i="377">Thinking like a programmer</li><li data-i="378">First terms inside code</li></ul></div></div>
+</article>
+<h3 class="sub-h" id="month1" data-i="400">Month 1 posts</h3>
+<div class="cgrid2" style="margin-bottom:36px">
+<article class="ccase" data-set="p01">
+<p class="label" data-i="390">Post 1 · 10 slides</p>
+<h3 data-i="391">What is a computer?</h3>
+<p data-i="392">Eight concepts: computer, data, input, processing, output, storage, user and machine.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/p01-01.webp" width="800" height="800" loading="lazy" alt="Cover: what is a computer?"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/p01-02.webp" width="800" height="800" loading="lazy" alt="Computer"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/p01-03.webp" width="800" height="800" loading="lazy" alt="Data"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/p01-04.webp" width="800" height="800" loading="lazy" alt="Input"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/p01-05.webp" width="800" height="800" loading="lazy" alt="Processing"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/p01-06.webp" width="800" height="800" loading="lazy" alt="Output"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/p01-07.webp" width="800" height="800" loading="lazy" alt="Storage"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/p01-08.webp" width="800" height="800" loading="lazy" alt="User"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/p01-09.webp" width="800" height="800" loading="lazy" alt="Machine"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/p01-10.webp" width="800" height="800" loading="lazy" alt="Closing slide: save, follow and share"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="393" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="394">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="p02">
+<p class="label" data-i="395">Post 2 · 10 slides</p>
+<h3 data-i="396">What are the components of a computer?</h3>
+<p data-i="397">Eight concepts: hardware, CPU, RAM, storage drive, motherboard, GPU, keyboard and mouse, and monitor.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/p02-01.webp" width="800" height="800" loading="lazy" alt="Cover: what are the components of a computer?"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/p02-02.webp" width="800" height="800" loading="lazy" alt="Hardware"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/p02-03.webp" width="800" height="800" loading="lazy" alt="CPU"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/p02-04.webp" width="800" height="800" loading="lazy" alt="RAM"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/p02-05.webp" width="800" height="800" loading="lazy" alt="Storage drive"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/p02-06.webp" width="800" height="800" loading="lazy" alt="Motherboard"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/p02-07.webp" width="800" height="800" loading="lazy" alt="GPU"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/p02-08.webp" width="800" height="800" loading="lazy" alt="Keyboard and mouse"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/p02-09.webp" width="800" height="800" loading="lazy" alt="Monitor"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/p02-10.webp" width="800" height="800" loading="lazy" alt="Closing slide: save, follow and share"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="398" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="399">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="p03">
+<p class="label" data-i="406">Post 3 · 10 slides</p>
+<h3 data-i="407">Software and operating systems</h3>
+<p data-i="408">Eight concepts: software, operating system, Windows, Linux, macOS, application, system software and driver.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/p03-01.webp" width="800" height="800" loading="lazy" alt="Cover: Part 3, software and operating systems"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/p03-02.webp" width="800" height="800" loading="lazy" alt="Software"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/p03-03.webp" width="800" height="800" loading="lazy" alt="Operating system"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/p03-04.webp" width="800" height="800" loading="lazy" alt="Windows"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/p03-05.webp" width="800" height="800" loading="lazy" alt="Linux"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/p03-06.webp" width="800" height="800" loading="lazy" alt="macOS"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/p03-07.webp" width="800" height="800" loading="lazy" alt="Application"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/p03-08.webp" width="800" height="800" loading="lazy" alt="System software"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/p03-09.webp" width="800" height="800" loading="lazy" alt="Driver"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/p03-10.webp" width="800" height="800" loading="lazy" alt="Closing slide: save, follow and share"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="409" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="410">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="p04">
+<p class="label" data-i="411">Post 4 · 10 slides</p>
+<h3 data-i="412">Files and folders</h3>
+<p data-i="413">Eight concepts: file, folder, file name, file extension, path, copy, move and delete.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/p04-01.webp" width="800" height="800" loading="lazy" alt="Cover: Part 4, files and folders"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/p04-02.webp" width="800" height="800" loading="lazy" alt="File"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/p04-03.webp" width="800" height="800" loading="lazy" alt="Folder"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/p04-04.webp" width="800" height="800" loading="lazy" alt="File name"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/p04-05.webp" width="800" height="800" loading="lazy" alt="File extension"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/p04-06.webp" width="800" height="800" loading="lazy" alt="Path"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/p04-07.webp" width="800" height="800" loading="lazy" alt="Copy"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/p04-08.webp" width="800" height="800" loading="lazy" alt="Move"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/p04-09.webp" width="800" height="800" loading="lazy" alt="Delete"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/p04-10.webp" width="800" height="800" loading="lazy" alt="Closing slide: save, follow and share"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="414" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="415">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="p05">
+<p class="label" data-i="416">Post 5 · 10 slides</p>
+<h3 data-i="417">What is data?</h3>
+<p data-i="418">Eight concepts: data, information, text, number, image, audio, video and metadata.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/p05-01.webp" width="800" height="800" loading="lazy" alt="Cover: Part 5, what is data?"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/p05-02.webp" width="800" height="800" loading="lazy" alt="Data"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/p05-03.webp" width="800" height="800" loading="lazy" alt="Information"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/p05-04.webp" width="800" height="800" loading="lazy" alt="Text"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/p05-05.webp" width="800" height="800" loading="lazy" alt="Number"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/p05-06.webp" width="800" height="800" loading="lazy" alt="Image"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/p05-07.webp" width="800" height="800" loading="lazy" alt="Audio"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/p05-08.webp" width="800" height="800" loading="lazy" alt="Video"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/p05-09.webp" width="800" height="800" loading="lazy" alt="Metadata"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/p05-10.webp" width="800" height="800" loading="lazy" alt="Closing slide: save, follow and share"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="419" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="420">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="p06">
+<p class="label" data-i="421">Post 6 · 10 slides</p>
+<h3 data-i="422">The internet from zero</h3>
+<p data-i="423">Eight concepts: internet, network, Wi-Fi, router, IP address, browser, search engine, and download and upload.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/p06-01.webp" width="800" height="800" loading="lazy" alt="Cover: Part 6, the internet from zero"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/p06-02.webp" width="800" height="800" loading="lazy" alt="Internet"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/p06-03.webp" width="800" height="800" loading="lazy" alt="Network"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/p06-04.webp" width="800" height="800" loading="lazy" alt="Wi-Fi"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/p06-05.webp" width="800" height="800" loading="lazy" alt="Router"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/p06-06.webp" width="800" height="800" loading="lazy" alt="IP address"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/p06-07.webp" width="800" height="800" loading="lazy" alt="Browser"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/p06-08.webp" width="800" height="800" loading="lazy" alt="Search engine"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/p06-09.webp" width="800" height="800" loading="lazy" alt="Download and upload"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/p06-10.webp" width="800" height="800" loading="lazy" alt="Closing slide: save, follow and share"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="424" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="425">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="p07">
+<p class="label" data-i="426">Post 7 · 10 slides</p>
+<h3 data-i="427">The web and websites</h3>
+<p data-i="428">Eight concepts: web, website, web page, URL, domain name, link, homepage and hosting.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/p07-01.webp" width="800" height="800" loading="lazy" alt="Cover: Part 7, the web and websites"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/p07-02.webp" width="800" height="800" loading="lazy" alt="Web"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/p07-03.webp" width="800" height="800" loading="lazy" alt="Website"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/p07-04.webp" width="800" height="800" loading="lazy" alt="Web page"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/p07-05.webp" width="800" height="800" loading="lazy" alt="URL"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/p07-06.webp" width="800" height="800" loading="lazy" alt="Domain name"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/p07-07.webp" width="800" height="800" loading="lazy" alt="Link"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/p07-08.webp" width="800" height="800" loading="lazy" alt="Homepage"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/p07-09.webp" width="800" height="800" loading="lazy" alt="Hosting"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/p07-10.webp" width="800" height="800" loading="lazy" alt="Closing slide: save, follow and share"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="429" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="430">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="p08">
+<p class="label" data-i="431">Post 8 · 10 slides</p>
+<h3 data-i="432">Apps and programs</h3>
+<p data-i="433">Eight concepts: program, app, mobile app, desktop app, web app, login, account and settings.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/p08-01.webp" width="800" height="800" loading="lazy" alt="Cover: Part 8, apps and programs"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/p08-02.webp" width="800" height="800" loading="lazy" alt="Program"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/p08-03.webp" width="800" height="800" loading="lazy" alt="App"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/p08-04.webp" width="800" height="800" loading="lazy" alt="Mobile app"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/p08-05.webp" width="800" height="800" loading="lazy" alt="Desktop app"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/p08-06.webp" width="800" height="800" loading="lazy" alt="Web app"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/p08-07.webp" width="800" height="800" loading="lazy" alt="Login"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/p08-08.webp" width="800" height="800" loading="lazy" alt="Account"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/p08-09.webp" width="800" height="800" loading="lazy" alt="Settings"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/p08-10.webp" width="800" height="800" loading="lazy" alt="Closing slide: save, follow and share"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="434" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="435">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="p09">
+<p class="label" data-i="436">Post 9 · 10 slides</p>
+<h3 data-i="437">How do apps work behind the scenes?</h3>
+<p data-i="438">Eight concepts: client, server, request, response, database, API, frontend and backend.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/p09-01.webp" width="800" height="800" loading="lazy" alt="Cover: Part 9, how apps work behind the scenes"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/p09-02.webp" width="800" height="800" loading="lazy" alt="Client"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/p09-03.webp" width="800" height="800" loading="lazy" alt="Server"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/p09-04.webp" width="800" height="800" loading="lazy" alt="Request"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/p09-05.webp" width="800" height="800" loading="lazy" alt="Response"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/p09-06.webp" width="800" height="800" loading="lazy" alt="Database"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/p09-07.webp" width="800" height="800" loading="lazy" alt="API"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/p09-08.webp" width="800" height="800" loading="lazy" alt="Frontend"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/p09-09.webp" width="800" height="800" loading="lazy" alt="Backend"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/p09-10.webp" width="800" height="800" loading="lazy" alt="Closing slide: save, follow and share"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="439" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="440">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="p10">
+<p class="label" data-i="441">Post 10 · 10 slides</p>
+<h3 data-i="442">What is programming?</h3>
+<p data-i="443">Eight concepts: programming, code, programming language, syntax, statement, execution, error and bug.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/p10-01.webp" width="800" height="800" loading="lazy" alt="Cover: Part 10, what is programming?"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/p10-02.webp" width="800" height="800" loading="lazy" alt="Programming"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/p10-03.webp" width="800" height="800" loading="lazy" alt="Code"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/p10-04.webp" width="800" height="800" loading="lazy" alt="Programming language"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/p10-05.webp" width="800" height="800" loading="lazy" alt="Syntax"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/p10-06.webp" width="800" height="800" loading="lazy" alt="Statement"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/p10-07.webp" width="800" height="800" loading="lazy" alt="Execution"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/p10-08.webp" width="800" height="800" loading="lazy" alt="Error"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/p10-09.webp" width="800" height="800" loading="lazy" alt="Bug"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/p10-10.webp" width="800" height="800" loading="lazy" alt="Closing slide: save, follow and share"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="444" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="445">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="p11">
+<p class="label" data-i="446">Post 11 · 10 slides</p>
+<h3 data-i="447">What is computational thinking?</h3>
+<p data-i="448">Eight concepts: problem solving, algorithm, logic, input, process, output, flowchart and pseudocode.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/p11-01.webp" width="800" height="800" loading="lazy" alt="Cover: Part 11, what is programmer thinking?"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/p11-02.webp" width="800" height="800" loading="lazy" alt="Problem solving"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/p11-03.webp" width="800" height="800" loading="lazy" alt="Algorithm"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/p11-04.webp" width="800" height="800" loading="lazy" alt="Logic"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/p11-05.webp" width="800" height="800" loading="lazy" alt="Input"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/p11-06.webp" width="800" height="800" loading="lazy" alt="Process"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/p11-07.webp" width="800" height="800" loading="lazy" alt="Output"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/p11-08.webp" width="800" height="800" loading="lazy" alt="Flowchart"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/p11-09.webp" width="800" height="800" loading="lazy" alt="Pseudocode"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/p11-10.webp" width="800" height="800" loading="lazy" alt="Closing slide: save, follow and share"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="449" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="450">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="p12">
+<p class="label" data-i="451">Post 12 · 10 slides</p>
+<h3 data-i="452">First terms inside code</h3>
+<p data-i="453">Eight concepts: variable, value, data type, string, number, boolean, function and comment.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/p12-01.webp" width="800" height="800" loading="lazy" alt="Cover: Part 12, first terms inside code"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/p12-02.webp" width="800" height="800" loading="lazy" alt="Variable"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/p12-03.webp" width="800" height="800" loading="lazy" alt="Value"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/p12-04.webp" width="800" height="800" loading="lazy" alt="Data type"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/p12-05.webp" width="800" height="800" loading="lazy" alt="String"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/p12-06.webp" width="800" height="800" loading="lazy" alt="Number"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/p12-07.webp" width="800" height="800" loading="lazy" alt="Boolean"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/p12-08.webp" width="800" height="800" loading="lazy" alt="Function"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/p12-09.webp" width="800" height="800" loading="lazy" alt="Comment"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/p12-10.webp" width="800" height="800" loading="lazy" alt="Closing slide: save, follow and share"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="454" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="455">See it on Instagram</span></a></div>
+</article>
+
+
+
+
+
+
+
+
+
+
+</div>
+<h3 class="sub-h" id="series1" data-i="388">Series 1 · Diasti's journeys</h3>
+<p class="fine" data-i="389" style="max-width:46em;margin:0 0 18px">Three illustrated stories that recap the first 12 posts: Diasti, the cartoon guide, follows one everyday action step by step.</p>
+<div class="cgrid2 c3">
+<article class="ccase" data-set="pc" data-title="Diasti's Journey with the Computer">
+<p class="label" data-i="336">Carousel · 8 slides</p>
+<h3 data-i="337">Diasti's Journey with the Computer</h3>
+<p data-i="338">Follows what happens from the moment you press the power button until the safe shutdown: boot, loading the operating system, input, processing, apps and the internet, output and storage.</p>
+<div aria-label="Slides" class="cstrip" role="list"><button aria-label="Open slide 1 of 8" class="cs-slide" data-slide="0" type="button"><img alt="Cover: the journey from power on to shutdown" height="950" loading="lazy" src="assets/content/pc-01.webp" width="760"/></button><button aria-label="Open slide 2 of 8" class="cs-slide" data-slide="1" type="button"><img alt="1. Power on and boot" height="950" loading="lazy" src="assets/content/pc-02.webp" width="760"/></button><button aria-label="Open slide 3 of 8" class="cs-slide" data-slide="2" type="button"><img alt="2. Loading the operating system" height="950" loading="lazy" src="assets/content/pc-03.webp" width="760"/></button><button aria-label="Open slide 4 of 8" class="cs-slide" data-slide="3" type="button"><img alt="3. User input" height="950" loading="lazy" src="assets/content/pc-04.webp" width="760"/></button><button aria-label="Open slide 5 of 8" class="cs-slide" data-slide="4" type="button"><img alt="4. What happens inside the processor" height="950" loading="lazy" src="assets/content/pc-05.webp" width="760"/></button><button aria-label="Open slide 6 of 8" class="cs-slide" data-slide="5" type="button"><img alt="5. Talking to apps and the internet" height="950" loading="lazy" src="assets/content/pc-06.webp" width="760"/></button><button aria-label="Open slide 7 of 8" class="cs-slide" data-slide="6" type="button"><img alt="6. Showing the result and saving work" height="950" loading="lazy" src="assets/content/pc-07.webp" width="760"/></button><button aria-label="Open slide 8 of 8" class="cs-slide" data-slide="7" type="button"><img alt="7. Safe shutdown and summary" height="950" loading="lazy" src="assets/content/pc-08.webp" width="760"/></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="339" data-slide="0" type="button">View slides</button><a class="btn" data-i="340" href="https://www.instagram.com/ahmedsamir.codes/" rel="noopener" target="_blank">See it on Instagram</a></div>
+</article>
+<article class="ccase" data-set="net" data-title="Diasti's Journey with the Internet and the Web">
+<p class="label" data-i="341">Carousel · 8 slides</p>
+<h3 data-i="342">Diasti's Journey with the Internet and the Web</h3>
+<p data-i="343">Follows a website from the network connection until the page appears: the network, the internet versus Google, the browser, domain names and URLs, the request to the server and hosting, and the response.</p>
+<div aria-label="Slides" class="cstrip" role="list"><button aria-label="Open slide 1 of 8" class="cs-slide" data-slide="0" type="button"><img alt="Cover: the journey from the network to the web page" height="950" loading="lazy" src="assets/content/net-01.webp" width="760"/></button><button aria-label="Open slide 2 of 8" class="cs-slide" data-slide="1" type="button"><img alt="1. Connecting to the network" height="950" loading="lazy" src="assets/content/net-02.webp" width="760"/></button><button aria-label="Open slide 3 of 8" class="cs-slide" data-slide="2" type="button"><img alt="2. The internet is not Google" height="950" loading="lazy" src="assets/content/net-03.webp" width="760"/></button><button aria-label="Open slide 4 of 8" class="cs-slide" data-slide="3" type="button"><img alt="3. Opening the browser" height="950" loading="lazy" src="assets/content/net-04.webp" width="760"/></button><button aria-label="Open slide 5 of 8" class="cs-slide" data-slide="4" type="button"><img alt="4. Typing the site address" height="950" loading="lazy" src="assets/content/net-05.webp" width="760"/></button><button aria-label="Open slide 6 of 8" class="cs-slide" data-slide="5" type="button"><img alt="5. The request goes to the server" height="950" loading="lazy" src="assets/content/net-06.webp" width="760"/></button><button aria-label="Open slide 7 of 8" class="cs-slide" data-slide="6" type="button"><img alt="6. The page comes back and appears" height="950" loading="lazy" src="assets/content/net-07.webp" width="760"/></button><button aria-label="Open slide 8 of 8" class="cs-slide" data-slide="7" type="button"><img alt="7. Summary of the whole journey" height="950" loading="lazy" src="assets/content/net-08.webp" width="760"/></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="344" data-slide="0" type="button">View slides</button><a class="btn" data-i="345" href="https://www.instagram.com/ahmedsamir.codes/" rel="noopener" target="_blank">See it on Instagram</a></div>
+</article>
+<article class="ccase" data-set="app">
+<p class="label" data-i="401">Carousel · 8 slides</p>
+<h3 data-i="402">Diasti's Journey with the App</h3>
+<p data-i="403">Follows what happens from opening an app until the result appears: the interface, input, running the code, the server and database, and the result coming back.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 8"><img src="assets/content/app-01.webp" width="760" height="950" loading="lazy" alt="Cover: the journey of an app from opening to result"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 8"><img src="assets/content/app-02.webp" width="760" height="950" loading="lazy" alt="1. Diasti opens the app"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 8"><img src="assets/content/app-03.webp" width="760" height="950" loading="lazy" alt="2. Diasti interacts with the interface"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 8"><img src="assets/content/app-04.webp" width="760" height="950" loading="lazy" alt="3. Diasti presses a button"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 8"><img src="assets/content/app-05.webp" width="760" height="950" loading="lazy" alt="4. The code starts running"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 8"><img src="assets/content/app-06.webp" width="760" height="950" loading="lazy" alt="5. When the app needs data"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 8"><img src="assets/content/app-07.webp" width="760" height="950" loading="lazy" alt="6. The result comes back to Diasti"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 8"><img src="assets/content/app-08.webp" width="760" height="950" loading="lazy" alt="7. Summary: the app's journey from interface to result"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="404" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="405">See it on Instagram</span></a></div>
+</article>
+</div>
+<h3 class="sub-h" id="series2" data-i="456" style="margin-top:36px">Series 2 · How to buy a phone</h3>
+<p class="fine" data-i="457" style="max-width:46em;margin:0 0 18px">Four posts where Diasti explains how to choose a phone without being fooled by big numbers.</p>
+<div class="cgrid2 c3">
+<article class="ccase" data-set="types">
+<p class="label" data-i="463">Part 1 of 4 · 10 slides</p>
+<h3 data-i="464">Diasti Understands Phone Types</h3>
+<p data-i="465">The six kinds of phones and who each one is for: economic, mid-range, upper mid-range, flagship, gaming, camera, and business or simple-use, then how to pick the type that fits how you use it.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/pt-01.webp" width="760" height="950" loading="lazy" alt="Cover: Diasti understands phone types"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/pt-02.webp" width="760" height="950" loading="lazy" alt="The problem: not every phone suits everyone"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/pt-03.webp" width="760" height="950" loading="lazy" alt="Economic phone"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/pt-04.webp" width="760" height="950" loading="lazy" alt="Mid-range phone"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/pt-05.webp" width="760" height="950" loading="lazy" alt="Upper mid-range phone"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/pt-06.webp" width="760" height="950" loading="lazy" alt="Flagship phone"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/pt-07.webp" width="760" height="950" loading="lazy" alt="Gaming phone"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/pt-08.webp" width="760" height="950" loading="lazy" alt="Camera phone"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/pt-09.webp" width="760" height="950" loading="lazy" alt="Business and simple-use phones"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/pt-10.webp" width="760" height="950" loading="lazy" alt="Which type to choose"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="466" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="467">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="phone">
+<p class="label" data-i="458">Part 2 of 4 · 10 slides</p>
+<h3 data-i="459">Diasti Buys a Phone</h3>
+<p data-i="460">How to choose a phone without being fooled: why big numbers are not enough, then processor, RAM, storage, battery, screen, camera and updates, common mistakes, and the questions to ask before buying.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/ph-01.webp" width="760" height="950" loading="lazy" alt="Cover: Diasti buys a phone"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/ph-02.webp" width="760" height="950" loading="lazy" alt="The problem: big numbers are not enough"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/ph-03.webp" width="760" height="950" loading="lazy" alt="Processor"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/ph-04.webp" width="760" height="950" loading="lazy" alt="RAM"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/ph-05.webp" width="760" height="950" loading="lazy" alt="Storage"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/ph-06.webp" width="760" height="950" loading="lazy" alt="Battery"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/ph-07.webp" width="760" height="950" loading="lazy" alt="Screen"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/ph-08.webp" width="760" height="950" loading="lazy" alt="Camera and updates"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/ph-09.webp" width="760" height="950" loading="lazy" alt="Common mistakes"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/ph-10.webp" width="760" height="950" loading="lazy" alt="How to buy the right phone"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="461" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="462">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="usage">
+<p class="label" data-i="468">Part 3 of 4 · 10 slides</p>
+<h3 data-i="469">Diasti Picks His Phone by His Usage</h3>
+<p data-i="470">Choosing a phone by what you do with it: the questions to ask yourself first, then what suits a student, social media, photography, gaming, work, older adults and kids, and a one-slide summary.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/pu-01.webp" width="760" height="950" loading="lazy" alt="Cover: Diasti picks his phone by his usage"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/pu-02.webp" width="760" height="950" loading="lazy" alt="Before you choose, ask yourself"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/pu-03.webp" width="760" height="950" loading="lazy" alt="Student phone"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/pu-04.webp" width="760" height="950" loading="lazy" alt="Social media phone"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/pu-05.webp" width="760" height="950" loading="lazy" alt="Camera phone"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/pu-06.webp" width="760" height="950" loading="lazy" alt="Gamer phone"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/pu-07.webp" width="760" height="950" loading="lazy" alt="Work phone"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/pu-08.webp" width="760" height="950" loading="lazy" alt="Phone for older adults"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/pu-09.webp" width="760" height="950" loading="lazy" alt="Phone for kids"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/pu-10.webp" width="760" height="950" loading="lazy" alt="Summary: choose by your usage"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="471" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="472">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="numbers">
+<p class="label" data-i="473">Part 4 of 4 · 10 slides</p>
+<h3 data-i="474">Phone Numbers Can Fool You</h3>
+<p data-i="475">Why a big number is not a better phone: 108MP camera, 12GB RAM, 5000mAh battery, 120Hz screen, 120W charging, AI camera, big discounts and specs on paper, then a ten-point checklist before you pay.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/pn-01.webp" width="760" height="950" loading="lazy" alt="Cover: numbers in a phone can fool you"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/pn-02.webp" width="760" height="950" loading="lazy" alt="108MP: a camera is not just megapixels"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/pn-03.webp" width="760" height="950" loading="lazy" alt="12GB RAM: big RAM is not everything"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/pn-04.webp" width="760" height="950" loading="lazy" alt="5000mAh: a battery is not just a number"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/pn-05.webp" width="760" height="950" loading="lazy" alt="120Hz: smoothness is not important for everyone"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/pn-06.webp" width="760" height="950" loading="lazy" alt="120W fast charge: ask before you trust it"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/pn-07.webp" width="760" height="950" loading="lazy" alt="AI camera: AI is not magic"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/pn-08.webp" width="760" height="950" loading="lazy" alt="Big discount: not every discount is a deal"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/pn-09.webp" width="760" height="950" loading="lazy" alt="Specs on paper: not every spec means a better experience"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/pn-10.webp" width="760" height="950" loading="lazy" alt="Checklist before you buy"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="476" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="477">See it on Instagram</span></a></div>
+</article>
+</div>
+<h3 class="sub-h" id="series3" data-i="478" style="margin-top:36px">Series 3 · How to buy a laptop</h3>
+<p class="fine" data-i="479">Six posts where Diasti explains how to choose a laptop without being fooled by names and big numbers.</p>
+<div class="cgrid2 c3">
+<article class="ccase" data-set="laptop">
+<p class="label" data-i="480">Part 1 of 6 · 10 slides</p>
+<h3 data-i="481">Diasti Buys a Laptop</h3>
+<p data-i="482">The parts that decide a laptop: processor, RAM, SSD, graphics card, screen, battery and ports, then the common mistakes and a checklist to review before you pay.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/lp-01.webp" width="760" height="950" loading="lazy" alt="Cover: Diasti buys a laptop"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/lp-02.webp" width="760" height="950" loading="lazy" alt="The problem: the name alone does not set the power"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/lp-03.webp" width="760" height="950" loading="lazy" alt="Processor (CPU)"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/lp-04.webp" width="760" height="950" loading="lazy" alt="RAM"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/lp-05.webp" width="760" height="950" loading="lazy" alt="SSD storage"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/lp-06.webp" width="760" height="950" loading="lazy" alt="Graphics card (GPU)"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/lp-07.webp" width="760" height="950" loading="lazy" alt="Screen"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/lp-08.webp" width="760" height="950" loading="lazy" alt="Battery and ports"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/lp-09.webp" width="760" height="950" loading="lazy" alt="Common mistakes"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/lp-10.webp" width="760" height="950" loading="lazy" alt="Summary before you buy"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="483" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="484">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="laptoptypes">
+<p class="label" data-i="485">Part 2 of 6 · 10 slides</p>
+<h3 data-i="486">Diasti Understands Laptop Types</h3>
+<p data-i="487">Not all laptops are alike: student, business, gaming, ultrabook, workstation, 2-in-1 and Chromebook, what each is built for and where it falls short, then how to match one to your usage.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/lt-01.webp" width="760" height="950" loading="lazy" alt="Cover: Diasti understands laptop types"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/lt-02.webp" width="760" height="950" loading="lazy" alt="Are all laptops alike?"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/lt-03.webp" width="760" height="950" loading="lazy" alt="Student laptop"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/lt-04.webp" width="760" height="950" loading="lazy" alt="Business laptop"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/lt-05.webp" width="760" height="950" loading="lazy" alt="Gaming laptop"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/lt-06.webp" width="760" height="950" loading="lazy" alt="Ultrabook (lightweight laptop)"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/lt-07.webp" width="760" height="950" loading="lazy" alt="Workstation"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/lt-08.webp" width="760" height="950" loading="lazy" alt="2-in-1 laptop"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/lt-09.webp" width="760" height="950" loading="lazy" alt="Chromebook"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/lt-10.webp" width="760" height="950" loading="lazy" alt="Summary: know your usage"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="488" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="489">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="laptopusage">
+<p class="label" data-i="490">Part 3 of 6 · 10 slides</p>
+<h3 data-i="491">Diasti Picks His Laptop by His Usage</h3>
+<p data-i="492">Choosing a laptop by what you do with it: the questions to ask first, then what matters for students, programming, data analysis, design, video editing, gaming, and work and daily use.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/lu-01.webp" width="760" height="950" loading="lazy" alt="Cover: Diasti picks his laptop by his usage"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/lu-02.webp" width="760" height="950" loading="lazy" alt="Ask yourself first, before the specs"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/lu-03.webp" width="760" height="950" loading="lazy" alt="Laptop for students"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/lu-04.webp" width="760" height="950" loading="lazy" alt="Laptop for programming"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/lu-05.webp" width="760" height="950" loading="lazy" alt="Laptop for data and analysis"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/lu-06.webp" width="760" height="950" loading="lazy" alt="Laptop for design and graphics"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/lu-07.webp" width="760" height="950" loading="lazy" alt="Laptop for video editing"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/lu-08.webp" width="760" height="950" loading="lazy" alt="Laptop for gaming"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/lu-09.webp" width="760" height="950" loading="lazy" alt="Laptop for work and daily use"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/lu-10.webp" width="760" height="950" loading="lazy" alt="Summary: your usage sets the specs"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="493" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="494">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="laptopnumbers">
+<p class="label" data-i="495">Part 4 of 6 · 10 slides</p>
+<h3 data-i="496">Laptop Numbers Can Fool You</h3>
+<p data-i="497">Why a name or a big number is not a better laptop: Core i7, processor generation, RAM, SSD vs HDD, the graphics card, screen size, battery on paper, and heat and cooling, then a checklist before you buy.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/ln-01.webp" width="760" height="950" loading="lazy" alt="Cover: numbers in a laptop can fool you"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/ln-02.webp" width="760" height="950" loading="lazy" alt="Core i7 is not always stronger"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/ln-03.webp" width="760" height="950" loading="lazy" alt="Processor generation matters"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/ln-04.webp" width="760" height="950" loading="lazy" alt="Big RAM is not everything"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/ln-05.webp" width="760" height="950" loading="lazy" alt="SSD vs HDD"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/ln-06.webp" width="760" height="950" loading="lazy" alt="GPU: not just the name"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/ln-07.webp" width="760" height="950" loading="lazy" alt="A 15.6-inch screen does not mean a good screen"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/ln-08.webp" width="760" height="950" loading="lazy" alt="Battery on paper is not the real battery"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/ln-09.webp" width="760" height="950" loading="lazy" alt="Heat and cooling matter"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/ln-10.webp" width="760" height="950" loading="lazy" alt="Summary: buy with your mind"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="498" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="499">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="laptopused">
+<p class="label" data-i="500">Part 5 of 6 · 10 slides</p>
+<h3 data-i="501">New or Used Laptop?</h3>
+<p data-i="502">How to choose without falling into a market trap: when new is better, when used is a deal, then what to inspect on a used laptop (battery, screen, keyboard and ports, heat) and what to ask for (warranty, invoice, full model name).</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/lw-01.webp" width="760" height="950" loading="lazy" alt="Cover: new or used laptop?"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/lw-02.webp" width="760" height="950" loading="lazy" alt="A bargain or a trap?"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/lw-03.webp" width="760" height="950" loading="lazy" alt="When is new better?"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/lw-04.webp" width="760" height="950" loading="lazy" alt="When is used a good deal?"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/lw-05.webp" width="760" height="950" loading="lazy" alt="Check the battery"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/lw-06.webp" width="760" height="950" loading="lazy" alt="Check the screen"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/lw-07.webp" width="760" height="950" loading="lazy" alt="Check the keyboard, body and ports"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/lw-08.webp" width="760" height="950" loading="lazy" alt="Check heat and performance"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/lw-09.webp" width="760" height="950" loading="lazy" alt="Warranty, invoice and model"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/lw-10.webp" width="760" height="950" loading="lazy" alt="Checklist before buying a used laptop"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="503" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="504">See it on Instagram</span></a></div>
+</article>
+<article class="ccase" data-set="laptopbudget">
+<p class="label" data-i="505">Part 6 of 6 · 10 slides</p>
+<h3 data-i="506">Diasti Picks a Laptop by His Budget</h3>
+<p data-i="507">Not the priciest laptop, the one that fits you: set your budget, define your usage, rank your priorities, when to pay more and when not to, minimum and better specs, then a checklist before you pay.</p>
+<div class="cstrip" role="list" aria-label="Slides"><button type="button" class="cs-slide" data-slide="0" aria-label="Open slide 1 of 10"><img src="assets/content/lb-01.webp" width="760" height="950" loading="lazy" alt="Cover: Diasti picks a laptop by his budget"></button><button type="button" class="cs-slide" data-slide="1" aria-label="Open slide 2 of 10"><img src="assets/content/lb-02.webp" width="760" height="950" loading="lazy" alt="Set your budget"></button><button type="button" class="cs-slide" data-slide="2" aria-label="Open slide 3 of 10"><img src="assets/content/lb-03.webp" width="760" height="950" loading="lazy" alt="Define your usage"></button><button type="button" class="cs-slide" data-slide="3" aria-label="Open slide 4 of 10"><img src="assets/content/lb-04.webp" width="760" height="950" loading="lazy" alt="Rank your priorities"></button><button type="button" class="cs-slide" data-slide="4" aria-label="Open slide 5 of 10"><img src="assets/content/lb-05.webp" width="760" height="950" loading="lazy" alt="When to pay more"></button><button type="button" class="cs-slide" data-slide="5" aria-label="Open slide 6 of 10"><img src="assets/content/lb-06.webp" width="760" height="950" loading="lazy" alt="When not to pay more"></button><button type="button" class="cs-slide" data-slide="6" aria-label="Open slide 7 of 10"><img src="assets/content/lb-07.webp" width="760" height="950" loading="lazy" alt="Minimum recommended specs"></button><button type="button" class="cs-slide" data-slide="7" aria-label="Open slide 8 of 10"><img src="assets/content/lb-08.webp" width="760" height="950" loading="lazy" alt="Better specs for the future"></button><button type="button" class="cs-slide" data-slide="8" aria-label="Open slide 9 of 10"><img src="assets/content/lb-09.webp" width="760" height="950" loading="lazy" alt="Checklist before you pay"></button><button type="button" class="cs-slide" data-slide="9" aria-label="Open slide 10 of 10"><img src="assets/content/lb-10.webp" width="760" height="950" loading="lazy" alt="Summary: choose wisely"></button></div>
+<div class="cta" style="margin:14px 0 0"><button class="btn primary cs-open" data-i="508" type="button" data-slide="0">View slides</button><a class="btn" href="https://www.instagram.com/ahmedsamir.codes/" target="_blank" rel="noopener"><span data-i="509">See it on Instagram</span></a></div>
+</article>
+</div>
+
+
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<p class="secnum" data-i="346" style="color:#20D9E8">07 · Contact</p>
+<h2 data-i="347">Let's build something meaningful together</h2>
+<div class="cta" style="margin-bottom:0">
+<a class="btn primary" data-i="349" href="https://www.linkedin.com/in/ahmed-samir-analytic/" rel="noopener" target="_blank">Message me on LinkedIn</a>
+<a class="btn" data-i="511" href="index.html">Back to portfolio</a>
+</div>
+<p class="foot" data-i="356" style="margin-bottom:0;margin-top:20px">© 2026 Ahmed Samir Abdelgawad Mohamed · Zagazig University, Egypt</p>
+</div>
+</section>
+</main>
+<a aria-label="Back to top" class="back-to-top" href="#top" id="backToTop">↑ <span data-i="357">Top</span></a>
+<div aria-label="Carousel slides" aria-modal="true" class="clb" hidden="" id="clb" role="dialog">
+<div class="clb-top"><strong id="clbTitle"></strong><span dir="ltr" id="clbCount"></span><button class="clb-close" data-i="360" id="clbClose" type="button">Close</button></div>
+<div class="clb-stage"><button aria-label="Previous slide" class="clb-nav" id="clbPrev" type="button"><span>‹</span></button><img alt="" id="clbImg"/><button aria-label="Next slide" class="clb-nav" id="clbNext" type="button"><span>›</span></button></div>
+</div>
+<script>
+(function(){
+  var AR={"333":"06 · المحتوى","476":"شاهد الشرائح","415":"شاهدها على إنستجرام","417":"يعني إيه بيانات؟","374":"الأسبوع 3","401":"سلسلة صور · 8 شرائح","489":"شاهدها على إنستجرام","430":"شاهدها على إنستجرام","420":"شاهدها على إنستجرام","404":"شاهد الشرائح","390":"بوست 1 · 10 شرائح","445":"شاهدها على إنستجرام","491":"دياسطي يختار لابتوبه حسب استخدامه","388":"السلسلة 1 · رحلات دياسطي","383":"بوستًا","370":"الملفات والبيانات والإنترنت","422":"الإنترنت من الصفر","442":"يعني إيه برمجة؟","369":"الأسبوع 2","492":"إزاي تختار اللابتوب حسب اللي هتعمله عليه: الأسئلة اللي تسألها لنفسك الأول، وبعدها المهم للطالب، وللبرمجة، وللداتا والتحليل، وللتصميم، وللمونتاج، وللألعاب، وللشغل والاستخدام اليومي.","479":"6 بوستات بيشرح فيها دياسطي إزاي تختار لابتوب من غير ما الأسماء والأرقام الكبيرة تضحك عليك.","414":"شاهد الشرائح","347":"لنبنِ شيئًا ذا معنى معًا","440":"شاهدها على إنستجرام","393":"شاهد الشرائح","366":"الملفات والمجلدات","408":"ثمانية مفاهيم: السوفتوير، ونظام التشغيل، وويندوز، ولينكس، وماك أو إس، والتطبيق، وبرامج النظام، والدرايفر.","338":"تتبّع ما يحدث من لحظة الضغط على زر التشغيل حتى الإغلاق الآمن: الإقلاع، وتحميل نظام التشغيل، والإدخال، والمعالجة، والتطبيقات والإنترنت، والإخراج والتخزين.","334":"أشرح ما أتعلمه","497":"ليه الاسم أو الرقم الكبير مش معناه لابتوب أحسن: Core i7، وجيل المعالج، والرام، وSSD مقابل HDD، وكارت الشاشة، وحجم الشاشة، والبطارية على الورق، والحرارة والتبريد، وبعدها قايمة قبل الشراء.","371":"الويب والمواقع","362":"مكونات الكمبيوتر","432":"التطبيقات والبرامج","448":"ثمانية مفاهيم: حل المشكلات، والخوارزمية، والمنطق، والإدخال، والمعالجة، والإخراج، ومخطط التدفق، وشبه الكود.","376":"يعني إيه برمجة؟","488":"شاهد الشرائح","501":"لابتوب جديد ولا مستعمل؟","400":"بوستات الشهر الأول","356":"© 2026 أحمد سمير عبد الجواد محمد · جامعة الزقازيق، مصر","435":"شاهدها على إنستجرام","504":"شاهدها على إنستجرام","387":"كل بوست فيه غلاف وثمانية مفاهيم وخاتمة تدعو للمتابعة. ويُشرح كل مفهوم بثلاث طرق: تعريف بسيط جدًا، ومثال من الحياة، وعلاقته بالبرمجة.","1":"أحمد سمير","478":"السلسلة 3 · إزاي تشتري لابتوب","411":"بوست 4 · 10 شرائح","454":"شاهد الشرائح","423":"ثمانية مفاهيم: الإنترنت، والشبكة، والواي فاي، والراوتر، وعنوان IP، والمتصفح، ومحرك البحث، والتنزيل والرفع.","441":"بوست 10 · 10 شرائح","481":"دياسطي يشتري لابتوب","472":"شاهدها على إنستجرام","495":"الجزء 4 من 6 · 10 شرائح","509":"شاهدها على إنستجرام","498":"شاهد الشرائح","506":"دياسطي يختار لابتوب بميزانيته","511":"الرجوع للبورتفوليو","429":"شاهد الشرائح","384":"مفهومًا مشروحًا","8":"تواصل معي","474":"أرقام في الموبايل ممكن تخدعك","493":"شاهد الشرائح","421":"بوست 6 · 10 شرائح","341":"سلسلة صور · 8 شرائح","466":"شاهد الشرائح","459":"دياسطي يشتري موبايل","500":"الجزء 5 من 6 · 10 شرائح","344":"شاهد الشرائح","382":"التأسيس: قبل ما تكتب أول سطر كود","397":"ثمانية مفاهيم: الهاردوير، والمعالج، والرام، ووحدة التخزين، واللوحة الأم، وكرت الشاشة، والكيبورد والماوس، والشاشة.","460":"إزاي تختار موبايل صح من غير ما يتضحك عليك: ليه الأرقام الكبيرة مش كفاية، وبعدها المعالج، والرام، والتخزين، والبطارية، والشاشة، والكاميرا والتحديثات، والأخطاء الشائعة، والأسئلة اللي تسألها لنفسك قبل الشراء.","505":"الجزء 6 من 6 · 10 شرائح","465":"أنواع الموبايلات وكل نوع لمين: الاقتصادي، والمتوسط، وفوق المتوسط، والفلاجشيب، وموبايل الألعاب، وموبايل التصوير، وموبايل الشغل والاستخدام البسيط، وبعدها إزاي تختار النوع اللي يناسب استخدامك.","453":"ثمانية مفاهيم: المتغير، والقيمة، ونوع البيانات، والنص، والرقم، والمنطقي (Boolean)، والدالة، والتعليق.","428":"ثمانية مفاهيم: الويب، والموقع الإلكتروني، وصفحة الويب، وعنوان الصفحة URL، واسم النطاق، والرابط، والصفحة الرئيسية، والاستضافة.","391":"يعني إيه كمبيوتر؟","507":"مش أغلى لابتوب، أفضل لابتوب يناسبك: حدد ميزانيتك، وحدد استخدامك، ورتب أولوياتك، وإمتى تدفع زيادة وإمتى لأ، وأقل مواصفات مقترحة ومواصفات أفضل للمستقبل، وبعدها قايمة قبل ما تدفع.","364":"الأسبوع 1","424":"شاهد الشرائح","335":"سلسلة للمبتدئين بالعربية على إنستجرام. يغطي الشهر الأول 12 بوستًا و96 مفهومًا، من معنى الكمبيوتر إلى معنى الكود، دون افتراض أي معرفة سابقة.","434":"شاهد الشرائح","386":"شرائح في كل بوست","502":"إزاي تختار من غير ما تقع في فخ السوق: إمتى الجديد أفضل، وإمتى المستعمل يبقى صفقة، وبعدها تفحص إيه في المستعمل (البطارية، والشاشة، والكيبورد والمداخل، والحرارة) وتطلب إيه (الضمان، والفاتورة، واسم الموديل كامل).","486":"دياسطي يفهم أنواع اللابتوبات","399":"شاهدها على إنستجرام","473":"الجزء 4 من 4 · 10 شرائح","395":"بوست 2 · 10 شرائح","337":"رحلة دياسطي مع الكمبيوتر","402":"رحلة دياسطي مع التطبيق","405":"شاهدها على إنستجرام","340":"شاهدها على إنستجرام","375":"الويب والتطبيقات وما خلف الكواليس","380":"البرمجة والتفكير وأساسيات الكود","381":"السلسلة · الشهر الأول","403":"تتبّع ما يحدث من فتح التطبيق حتى ظهور النتيجة: الواجهة، والإدخال، وتشغيل الكود، والسيرفر وقاعدة البيانات، ثم رجوع النتيجة.","463":"الجزء 1 من 4 · 10 شرائح","363":"البرامج وأنظمة التشغيل","444":"شاهد الشرائح","439":"شاهد الشرائح","392":"ثمانية مفاهيم: الكمبيوتر، والبيانات، والإدخال، والمعالجة، والإخراج، والتخزين، والمستخدم، والآلة.","437":"كيف تعمل التطبيقات خلف الكواليس؟","446":"بوست 11 · 10 شرائح","458":"الجزء 2 من 4 · 10 شرائح","451":"بوست 12 · 10 شرائح","456":"السلسلة 2 · إزاي تشتري موبايل","490":"الجزء 3 من 6 · 10 شرائح","425":"شاهدها على إنستجرام","480":"الجزء 1 من 6 · 10 شرائح","508":"شاهد الشرائح","483":"شاهد الشرائح","345":"شاهدها على إنستجرام","447":"يعني إيه التفكير البرمجي؟","0":"انتقل إلى المحتوى","336":"سلسلة صور · 8 شرائح","475":"ليه الرقم الكبير مش معناه موبايل أحسن: كاميرا 108MP، ورام 12GB، وبطارية 5000mAh، وشاشة 120Hz، وشحن 120W، وكاميرا الذكاء الاصطناعي، والخصومات الكبيرة، والمواصفات على الورق، وبعدها قايمة من 10 نقاط قبل ما تدفع.","346":"07 · تواصل معي","487":"مش كل اللابتوبات شبه بعض: لابتوب الطالب، وللأعمال، وللألعاب، والـ Ultrabook، والـ Workstation، والـ 2 في 1، والـ Chromebook، وكل نوع معمول لإيه وعيبه إيه، وبعدها إزاي تختار اللي يناسب استخدامك.","485":"الجزء 2 من 6 · 10 شرائح","457":"4 بوستات بيشرح فيها دياسطي إزاي تختار موبايل من غير ما الأرقام الكبيرة تضحك عليك.","449":"شاهد الشرائح","416":"بوست 5 · 10 شرائح","398":"شاهد الشرائح","357":"للأعلى","342":"رحلة دياسطي مع الإنترنت والويب","361":"يعني إيه كمبيوتر؟","394":"شاهدها على إنستجرام","462":"شاهدها على إنستجرام","484":"شاهدها على إنستجرام","379":"الأسبوع 4","427":"الويب والمواقع","389":"3 قصص مصوّرة بتراجع أول 12 بوست: دياسطي، الشخصية الكرتونية المرشدة، بيتتبّع فيها فعلًا يوميًا واحدًا خطوة بخطوة.","464":"دياسطي يفهم أنواع الموبايلات","431":"بوست 8 · 10 شرائح","409":"شاهد الشرائح","433":"ثمانية مفاهيم: البرنامج، والتطبيق، وتطبيق الموبايل، وتطبيق سطح المكتب، وتطبيق الويب، وتسجيل الدخول، والحساب، والإعدادات.","450":"شاهدها على إنستجرام","7":"المحتوى","410":"شاهدها على إنستجرام","468":"الجزء 3 من 4 · 10 شرائح","494":"شاهدها على إنستجرام","339":"شاهد الشرائح","5":"المشاريع","477":"شاهدها على إنستجرام","443":"ثمانية مفاهيم: البرمجة، والكود، ولغة البرمجة، والقواعد (Syntax)، والتعليمة، والتنفيذ، والخطأ، والخلل البرمجي (Bug).","349":"راسلني على LinkedIn","372":"التطبيقات والبرامج","499":"شاهدها على إنستجرام","377":"التفكير البرمجي","378":"أول مصطلحات داخل الكود","461":"شاهد الشرائح","385":"أسابيع","438":"ثمانية مفاهيم: العميل، والسيرفر، والطلب، والاستجابة، وقاعدة البيانات، وواجهة API، والواجهة الأمامية، والواجهة الخلفية.","365":"الكمبيوتر والهاردوير والسوفتوير","419":"شاهد الشرائح","6":"الشهادات","471":"شاهد الشرائح","510":"الرئيسية","467":"شاهدها على إنستجرام","343":"تتبّع الموقع من الاتصال بالشبكة حتى ظهور الصفحة: الشبكة، والإنترنت مقابل Google، والمتصفح، وأسماء النطاقات وعناوين URL، والطلب إلى السيرفر والاستضافة، ثم الرد.","469":"دياسطي يختار موبايله حسب استخدامه","436":"بوست 9 · 10 شرائح","426":"بوست 7 · 10 شرائح","470":"إزاي تختار الموبايل حسب استخدامك: الأسئلة اللي تسألها لنفسك الأول، وبعدها اللي يناسب الطالب، والسوشيال، والتصوير، والألعاب، والشغل، وكبار السن، والأطفال، وخلاصة في شريحة واحدة.","367":"يعني إيه بيانات؟","406":"بوست 3 · 10 شرائح","396":"إيه هي مكونات الكمبيوتر؟","412":"الملفات والمجلدات","496":"أرقام في اللابتوب ممكن تخدعك","503":"شاهد الشرائح","418":"ثمانية مفاهيم: البيانات، والمعلومات، والنص، والأرقام، والصورة، والصوت، والفيديو، والبيانات الوصفية.","455":"شاهدها على إنستجرام","373":"كيف تعمل التطبيقات خلف الكواليس","413":"ثمانية مفاهيم: الملف، والمجلد، واسم الملف، وامتداد الملف، والمسار، والنسخ، والنقل، والحذف.","407":"البرامج وأنظمة التشغيل","482":"الأجزاء اللي بتحدد قوة اللابتوب: المعالج، والرام، والـ SSD، وكارت الشاشة، والشاشة، والبطارية والمداخل، وبعدها الأخطاء الشائعة وقايمة تراجعها قبل ما تدفع.","368":"الإنترنت من الصفر","360":"إغلاق","452":"أول مصطلحات داخل الكود"};
+  var backToTop=document.getElementById('backToTop');
+  function upd(){if(backToTop){backToTop.classList.toggle('visible',window.scrollY>520);}}
+  window.addEventListener('scroll',upd,{passive:true});upd();
+  var langBtn=document.getElementById('langBtn'),
+      i18n=[].slice.call(document.querySelectorAll('[data-i]')),enTitle=document.title;
+  i18n.forEach(function(el){el.setAttribute('data-en',el.innerHTML);});
+  function applyLang(l){
+    var rtl=l==='ar',root=document.documentElement;
+    root.lang=rtl?'ar':'en';root.dir=rtl?'rtl':'ltr';
+    i18n.forEach(function(el){
+      var k=el.getAttribute('data-i');
+      el.innerHTML=(rtl&&AR[k]!==undefined)?AR[k]:el.getAttribute('data-en');
+    });
+    document.title=rtl?"\u0627\u0644\u0645\u062d\u062a\u0648\u0649 | \u0623\u062d\u0645\u062f \u0633\u0645\u064a\u0631":enTitle;
+    if(langBtn){
+      langBtn.textContent=rtl?'EN':'\u0639\u0631\u0628\u064A';
+      langBtn.lang=rtl?'en':'ar';
+      langBtn.setAttribute('aria-label',rtl?'Switch to English':'\u0627\u0644\u062A\u0628\u062F\u064A\u0644 \u0625\u0644\u0649 \u0627\u0644\u0639\u0631\u0628\u064A\u0629');
+    }
+    try{localStorage.setItem('lang',l);}catch(e){}
+  }
+  if(langBtn){langBtn.addEventListener('click',function(){applyLang(document.documentElement.lang==='ar'?'en':'ar');});}
+  if(document.documentElement.lang==='ar'){applyLang('ar');}
+})();
+</script>
+<script>
+(function(){
+  var lb=document.getElementById('clb'); if(!lb) return;
+  var img=document.getElementById('clbImg'),cnt=document.getElementById('clbCount'),ttl=document.getElementById('clbTitle');
+  var prev=document.getElementById('clbPrev'),next=document.getElementById('clbNext'),closeB=document.getElementById('clbClose');
+  var slides=[],cur=0,opener=null;
+  function show(i){
+    cur=Math.max(0,Math.min(slides.length-1,i));
+    img.src=slides[cur].src; img.alt=slides[cur].alt;
+    cnt.textContent=(cur+1)+' / '+slides.length;
+    prev.disabled=cur===0; next.disabled=cur===slides.length-1;
+  }
+  function open(card,i,btn){
+    slides=[].slice.call(card.querySelectorAll('.cs-slide img'));
+    var h=card.querySelector('h3');ttl.textContent=h?h.textContent:'';
+    opener=btn; lb.hidden=false; document.body.style.overflow='hidden';
+    show(i); closeB.focus();
+  }
+  function close(){
+    lb.hidden=true; document.body.style.overflow='';
+    if(opener) opener.focus();
+  }
+  document.querySelectorAll('.ccase').forEach(function(card){
+    card.querySelectorAll('.cs-slide,.cs-open').forEach(function(b){
+      b.addEventListener('click',function(){open(card,parseInt(b.getAttribute('data-slide'),10)||0,b);});
+    });
+  });
+  prev.addEventListener('click',function(){show(cur-1);});
+  next.addEventListener('click',function(){show(cur+1);});
+  closeB.addEventListener('click',close);
+  lb.addEventListener('click',function(e){if(e.target===lb||e.target.classList.contains('clb-stage'))close();});
+  document.addEventListener('keydown',function(e){
+    if(lb.hidden) return;
+    var rtl=document.documentElement.dir==='rtl';
+    if(e.key==='Escape') close();
+    else if(e.key==='ArrowRight') show(cur+(rtl?-1:1));
+    else if(e.key==='ArrowLeft') show(cur+(rtl?1:-1));
+    else if(e.key==='Tab'){
+      var f=[closeB,prev,next].filter(function(x){return !x.disabled;});
+      var k=f.indexOf(document.activeElement);
+      if(e.shiftKey&&k<=0){e.preventDefault();f[f.length-1].focus();}
+      else if(!e.shiftKey&&k===f.length-1){e.preventDefault();f[0].focus();}
+    }
+  });
+}());
+</script>
+</body>
+</html>
