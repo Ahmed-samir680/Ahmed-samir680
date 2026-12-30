@@ -14,7 +14,7 @@
 <meta content="summary" name="twitter:card"/>
 <meta content="Illustrated beginner series: Month 1 foundations and the Diasti series on buying a phone and a laptop." property="og:description"/>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
-<script>try{if(localStorage.getItem("lang")==="ar"){var d=document.documentElement;d.lang="ar";d.dir="rtl"}}catch(e){}</script>
+<script>try{var th=localStorage.getItem("theme");if(th==="light"||th==="dark"){document.documentElement.setAttribute("data-theme",th)}}catch(e){}try{if(localStorage.getItem("lang")==="ar"){var d=document.documentElement;d.lang="ar";d.dir="rtl"}}catch(e){}</script>
 <style>
 /* Layout: dark-first brand system (Midnight Navy, Electric Cyan, AI Violet, Cloud White). Left-aligned hero with the AS logo card, case files for projects, a certificates ledger grouped by topic. One bold move: the cyan-to-violet gradient. */
 :root{
@@ -395,7 +395,8 @@ html[dir="rtl"] .badge-logo{right:auto;left:11%}
 .cgrid2 .ccase{display:flex;flex-direction:column}
 .cgrid2 .ccase .cstrip{margin-top:auto;padding-top:14px}
 .cgrid2 .ccase .cta{flex-wrap:wrap}
-.backrow{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;padding-top:28px}.backrow a{color:var(--accent);text-decoration:none;font-weight:500}.backrow a:hover{text-decoration:underline}</style>
+.backrow{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;padding-top:28px}.backrow a{color:var(--accent);text-decoration:none;font-weight:500}.backrow a:hover{text-decoration:underline}.theme-btn{flex:none;font:inherit;font-size:1.05rem;line-height:1;min-height:36px;min-width:36px;padding:0 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer;transition:border-color .2s,transform .2s}.theme-btn:hover{border-color:var(--accent);transform:translateY(-1px)}.top-in .theme-btn{margin-inline-start:8px}
+</style>
 </head>
 <body>
 <svg aria-hidden="true" focusable="false" height="0" style="position:absolute" width="0">
@@ -428,6 +429,7 @@ html[dir="rtl"] .badge-logo{right:auto;left:11%}
 <a data-i="7" href="#top" aria-current="page">Content</a>
 <a data-i="8" href="index.html#contact">Contact</a>
 </nav>
+<button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to light theme" title="Switch to light theme">☀</button>
 <button class="lang-btn" id="langBtn" type="button" lang="ar" aria-label="التبديل إلى العربية">عربي</button>
 </div>
 </header>
@@ -747,6 +749,28 @@ html[dir="rtl"] .badge-logo{right:auto;left:11%}
     }
   });
 }());
+</script>
+<script>
+(function(){
+  var b=document.getElementById('themeBtn'),root=document.documentElement,meta=document.querySelector('meta[name="theme-color"]');
+  function cur(){return root.getAttribute('data-theme')==='light'?'light':'dark';}
+  function paint(){
+    var light=cur()==='light',ar=root.lang==='ar';
+    b.textContent=light?'\u263E':'\u2600';
+    var t=ar?(light?'\u0627\u0644\u062A\u0628\u062F\u064A\u0644 \u0625\u0644\u0649 \u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u062F\u0627\u0643\u0646':'\u0627\u0644\u062A\u0628\u062F\u064A\u0644 \u0625\u0644\u0649 \u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u0641\u0627\u062A\u062D'):(light?'Switch to dark theme':'Switch to light theme');
+    b.setAttribute('aria-label',t);b.title=t;
+    if(meta)meta.setAttribute('content',light?'#F3F6FC':'#0B1020');
+  }
+  b.addEventListener('click',function(){
+    var n=cur()==='light'?'dark':'light';
+    root.setAttribute('data-theme',n);
+    try{localStorage.setItem('theme',n);}catch(e){}
+    paint();
+  });
+  var lb=document.getElementById('langBtn');
+  if(lb)lb.addEventListener('click',function(){setTimeout(paint,0);});
+  paint();
+})();
 </script>
 </body>
 </html>
