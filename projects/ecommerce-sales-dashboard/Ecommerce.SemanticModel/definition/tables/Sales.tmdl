@@ -1,0 +1,122 @@
+table 'Sales'
+	lineageTag: 47578b98-6783-56ed-9be2-a2104e1ae8fe
+
+	column 'Order ID'
+		dataType: string
+		lineageTag: c42d097b-57ca-5c5f-85e1-5dcdc5864401
+		summarizeBy: none
+		sourceColumn: Order ID
+
+	column 'Order Date'
+		dataType: dateTime
+		lineageTag: 4112f3b5-15fb-5dac-a734-a629db0035ad
+		summarizeBy: none
+		sourceColumn: Order Date
+		formatString: Short Date
+
+	column 'Product Key'
+		dataType: string
+		lineageTag: 568b6b08-dc80-5ebc-8615-7280a5cc9921
+		summarizeBy: none
+		sourceColumn: Product Key
+
+	column 'Geography Key'
+		dataType: string
+		lineageTag: cdd1b3d6-b087-5f26-b97c-d959bce66bc1
+		summarizeBy: none
+		sourceColumn: Geography Key
+
+	column 'Payment Mode'
+		dataType: string
+		lineageTag: 00862652-017b-5aea-aa0c-982345bc5328
+		summarizeBy: none
+		sourceColumn: Payment Mode
+
+	column 'Quantity'
+		dataType: int64
+		lineageTag: 5ebf208d-53ce-5a64-aba0-35806484302b
+		summarizeBy: none
+		sourceColumn: Quantity
+
+	column 'Unit Price'
+		dataType: double
+		lineageTag: 467b9e13-a320-540a-96ad-4cc579dd7f0a
+		summarizeBy: none
+		sourceColumn: Unit Price
+
+	column 'Discount'
+		dataType: double
+		lineageTag: 94b87181-5b6a-5156-8727-2ff1974dac52
+		summarizeBy: none
+		sourceColumn: Discount
+
+	column 'Sales'
+		dataType: double
+		lineageTag: 1a37c782-8639-589d-912a-5542f211479f
+		summarizeBy: none
+		sourceColumn: Sales
+
+	column 'Profit'
+		dataType: double
+		lineageTag: 9bd6bea0-2992-593f-878f-e7d8b0df007c
+		summarizeBy: none
+		sourceColumn: Profit
+
+	measure 'Total Sales' = SUM(Sales[Sales])
+		formatString: #,##0.00
+		lineageTag: 53eb2886-5ef2-5e61-aaf8-2f135f35393d
+
+	measure 'Total Profit' = SUM(Sales[Profit])
+		formatString: #,##0.00
+		lineageTag: e07008b2-f7ac-55d1-8619-dda30fa023d1
+
+	measure 'Profit Margin' = DIVIDE([Total Profit], [Total Sales])
+		formatString: 0.0%
+		lineageTag: 5052c1c4-db70-5646-bc50-99826d538d17
+
+	measure 'Orders' = DISTINCTCOUNT(Sales[Order ID])
+		formatString: #,##0
+		lineageTag: 76dd257b-0a58-50dc-9a4f-21bea095e2b0
+
+	measure 'Units Sold' = SUM(Sales[Quantity])
+		formatString: #,##0
+		lineageTag: e2accdf1-ba71-5569-8c34-c5fc61359aa0
+
+	measure 'Average Order Value' = DIVIDE([Total Sales], [Orders])
+		formatString: #,##0.00
+		lineageTag: 1bb3dbbf-372c-5292-8530-633685d18a0c
+
+	measure 'Gross Sales' = SUMX(Sales, Sales[Quantity] * Sales[Unit Price])
+		formatString: #,##0.00
+		lineageTag: e4f5f7c1-2040-543b-a187-efa08b9140db
+
+	measure 'Discount Value' = [Gross Sales] - [Total Sales]
+		formatString: #,##0.00
+		lineageTag: ddbcfd66-d5f7-5035-ae3f-59cdedd58fdd
+
+	measure 'Effective Discount' = DIVIDE([Discount Value], [Gross Sales])
+		formatString: 0.0%
+		lineageTag: 9edf4ca6-c6e6-57f2-ab93-5b34455f4b48
+
+	measure 'Sales Prior Year' = CALCULATE([Total Sales], DATEADD('Calendar'[Date], -1, YEAR))
+		formatString: #,##0.00
+		lineageTag: dc960ac7-a42f-524d-971d-8c34dd2bbc23
+
+	measure 'Sales YoY %' = DIVIDE([Total Sales] - [Sales Prior Year], [Sales Prior Year])
+		formatString: 0.0%
+		lineageTag: 146b9f1a-e750-5409-8fca-5500321a9268
+
+	partition 'Sales' = m
+		mode: import
+		source =
+			let
+			    Source = Excel.Workbook(File.Contents("C:\Users\ahmedsamir\Downloads\portfolio-editable\Ahmed-Samir-Portfolio-Editable\Ahmed_Samir_Ecommerce\Data\02_Cleaned_Data.xlsx"), null, true),
+			    Sheet = Source{[Item="Ecommerce_Sales_Data_2024_2025", Kind="Sheet"]}[Data],
+			    Headers = Table.PromoteHeaders(Sheet, [PromoteAllScalars=true]),
+			    Typed = Table.TransformColumnTypes(Headers, {{"Order ID", type text}, {"Order Date", type date}, {"Customer Name", type text}, {"Region", type text}, {"City", type text}, {"Category", type text}, {"Sub-Category", type text}, {"Product Name", type text}, {"Quantity", Int64.Type}, {"Unit Price", type number}, {"Discount", type number}, {"Sales", type number}, {"Profit", type number}, {"Payment Mode", type text}}, "en-US"),
+			    Trimmed = Table.TransformColumns(Typed, List.Transform({"Order ID","Customer Name","Region","City","Category","Sub-Category","Product Name","Payment Mode"}, each {_, Text.Trim, type text})),
+			    DiscountRate = Table.TransformColumns(Trimmed, {{"Discount", each _ / 100, type number}}),
+			    ProductKey = Table.AddColumn(DiscountRate, "Product Key", each Text.Combine({[Category],[#"Sub-Category"],[Product Name]},"|"), type text),
+			    GeoKey = Table.AddColumn(ProductKey, "Geography Key", each Text.Combine({[Region],[City]},"|"), type text)
+			in
+			    Table.SelectColumns(GeoKey, {"Order ID","Order Date","Product Key","Geography Key","Payment Mode","Quantity","Unit Price","Discount","Sales","Profit"})

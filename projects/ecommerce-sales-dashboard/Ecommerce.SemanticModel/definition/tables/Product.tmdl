@@ -1,0 +1,41 @@
+table 'Product'
+	lineageTag: d3dbaf2f-41af-5291-8c73-d4a908e0250c
+
+	column 'Product Key'
+		dataType: string
+		lineageTag: 2359296f-d935-5dcd-a83d-849703cef0a0
+		summarizeBy: none
+		sourceColumn: Product Key
+
+	column 'Category'
+		dataType: string
+		lineageTag: bc66e826-eecc-5c3f-a7b9-543456e85d7d
+		summarizeBy: none
+		sourceColumn: Category
+
+	column 'Sub-Category'
+		dataType: string
+		lineageTag: 18f40845-37ff-5316-85d2-aada8358c792
+		summarizeBy: none
+		sourceColumn: Sub-Category
+
+	column 'Product Name'
+		dataType: string
+		lineageTag: 6bf45660-0832-5d40-a621-6c5de99bc198
+		summarizeBy: none
+		sourceColumn: Product Name
+
+	partition 'Product' = m
+		mode: import
+		source =
+			let
+			    Source = Excel.Workbook(File.Contents("C:\Users\ahmedsamir\Downloads\portfolio-editable\Ahmed-Samir-Portfolio-Editable\Ahmed_Samir_Ecommerce\Data\02_Cleaned_Data.xlsx"), null, true),
+			    Sheet = Source{[Item="Ecommerce_Sales_Data_2024_2025", Kind="Sheet"]}[Data],
+			    Headers = Table.PromoteHeaders(Sheet, [PromoteAllScalars=true]),
+			    Typed = Table.TransformColumnTypes(Headers, {{"Order ID", type text}, {"Order Date", type date}, {"Customer Name", type text}, {"Region", type text}, {"City", type text}, {"Category", type text}, {"Sub-Category", type text}, {"Product Name", type text}, {"Quantity", Int64.Type}, {"Unit Price", type number}, {"Discount", type number}, {"Sales", type number}, {"Profit", type number}, {"Payment Mode", type text}}, "en-US"),
+			    Trimmed = Table.TransformColumns(Typed, List.Transform({"Order ID","Customer Name","Region","City","Category","Sub-Category","Product Name","Payment Mode"}, each {_, Text.Trim, type text})),
+			    DiscountRate = Table.TransformColumns(Trimmed, {{"Discount", each _ / 100, type number}}),
+			    ProductKey = Table.AddColumn(DiscountRate, "Product Key", each Text.Combine({[Category],[#"Sub-Category"],[Product Name]},"|"), type text),
+			    GeoKey = Table.AddColumn(ProductKey, "Geography Key", each Text.Combine({[Region],[City]},"|"), type text)
+			in
+			    Table.Distinct(Table.SelectColumns(GeoKey, {"Product Key","Category","Sub-Category","Product Name"}))

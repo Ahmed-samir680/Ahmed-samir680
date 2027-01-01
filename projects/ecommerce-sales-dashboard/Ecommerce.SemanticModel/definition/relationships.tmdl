@@ -1,0 +1,15 @@
+relationship c4726c1c-543f-5e6a-9924-896fdafcc3fa
+	fromColumn: Sales.'Order Date'
+	toColumn: 'Calendar'.'Date'
+
+relationship e8eafef8-21f9-5738-8bf1-a4dbbc7930f8
+	fromColumn: Sales.'Product Key'
+	toColumn: 'Product'.'Product Key'
+
+relationship e7f4fb6c-f12c-5e20-96c5-2146c42bcbc7
+	fromColumn: Sales.'Geography Key'
+	toColumn: 'Geography'.'Geography Key'
+
+relationship 7258efd4-32e6-5a2e-8d2f-e71a1818b8c8
+	fromColumn: Sales.'Payment Mode'
+	toColumn: 'Payment'.'Payment Mode'

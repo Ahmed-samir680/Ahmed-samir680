@@ -19,15 +19,16 @@ Fourth-year Computer Science student at Zagazig University (expected June 2027),
 ## 📈 Featured work
 | Project | What it is | Tools |
 |---|---|---|
+| **[Executive Sales Dashboard](projects/ecommerce-sales-dashboard)** (personal project) | 5,000 e-commerce orders, 533.67M sales, 79.71M profit, 14.9% margin. 4-page Power BI report with a star-schema model and DAX measures. | Power BI, DAX, Excel |
 | **[Road Traffic Accidents Analysis](https://github.com/Ahmed-samir680/Road-Traffic-Accidents-Analysis)** (team project, NTI; original [team repo](https://github.com/R0zanAmr/NTI-Road-Traffic-Accidents)) | Egypt road injuries and deaths, 2022–2025, 4-page Power BI dashboard. **My part: the SQL analysis ([SQL file](https://github.com/Ahmed-samir680/Road-Traffic-Accidents-Analysis/blob/main/sql/road_accident_analysis.sql)).** | MySQL, Power BI, Pandas, Power Query |
 | **[Secure Messaging Application](https://github.com/Ahmed-samir680/Secure-Messaging-Application)** (team project, Cryptography course) | Python/Tkinter desktop chat where messages are encrypted with AES-256-GCM, passwords are hashed with PBKDF2, and tampering with a message is detected. | Python, Tkinter, SQLite, PyCryptodome |
 | **Excel Dashboards** | Financial and Sales/Profit dashboards with slicers | Excel, Power Query, PivotCharts |
-| **Power BI Practice Dashboards** | E-commerce sales and employee attrition | Power BI |
+| **Power BI Practice Dashboard** | Employee attrition | Power BI |
 
 ### Dashboard previews
 <p>
 <img src="assets/road-accidents-overview.webp" width="48%" alt="Road Accidents Overview, Power BI">
-<img src="assets/powerbi-ecommerce.webp" width="48%" alt="E-commerce sales, Power BI">
+<img src="assets/ecommerce/overview.webp" width="48%" alt="E-commerce sales, Power BI">
 </p>
 <p>
 <img src="assets/excel-financial-dashboard.webp" width="48%" alt="Financial dashboard, Excel">

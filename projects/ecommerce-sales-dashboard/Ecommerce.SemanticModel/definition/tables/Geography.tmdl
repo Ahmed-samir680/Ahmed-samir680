@@ -1,0 +1,35 @@
+table 'Geography'
+	lineageTag: 51996aa7-d883-5983-bf60-e34ea2567667
+
+	column 'Geography Key'
+		dataType: string
+		lineageTag: 99df2784-3321-59c6-84e1-02f8de51a0a6
+		summarizeBy: none
+		sourceColumn: Geography Key
+
+	column 'Region'
+		dataType: string
+		lineageTag: 56a5494a-f42d-5f11-80fa-1cdd7d93e948
+		summarizeBy: none
+		sourceColumn: Region
+
+	column 'City'
+		dataType: string
+		lineageTag: 417e2987-2e5c-5f99-a5d2-f1a729346efd
+		summarizeBy: none
+		sourceColumn: City
+
+	partition 'Geography' = m
+		mode: import
+		source =
+			let
+			    Source = Excel.Workbook(File.Contents("C:\Users\ahmedsamir\Downloads\portfolio-editable\Ahmed-Samir-Portfolio-Editable\Ahmed_Samir_Ecommerce\Data\02_Cleaned_Data.xlsx"), null, true),
+			    Sheet = Source{[Item="Ecommerce_Sales_Data_2024_2025", Kind="Sheet"]}[Data],
+			    Headers = Table.PromoteHeaders(Sheet, [PromoteAllScalars=true]),
+			    Typed = Table.TransformColumnTypes(Headers, {{"Order ID", type text}, {"Order Date", type date}, {"Customer Name", type text}, {"Region", type text}, {"City", type text}, {"Category", type text}, {"Sub-Category", type text}, {"Product Name", type text}, {"Quantity", Int64.Type}, {"Unit Price", type number}, {"Discount", type number}, {"Sales", type number}, {"Profit", type number}, {"Payment Mode", type text}}, "en-US"),
+			    Trimmed = Table.TransformColumns(Typed, List.Transform({"Order ID","Customer Name","Region","City","Category","Sub-Category","Product Name","Payment Mode"}, each {_, Text.Trim, type text})),
+			    DiscountRate = Table.TransformColumns(Trimmed, {{"Discount", each _ / 100, type number}}),
+			    ProductKey = Table.AddColumn(DiscountRate, "Product Key", each Text.Combine({[Category],[#"Sub-Category"],[Product Name]},"|"), type text),
+			    GeoKey = Table.AddColumn(ProductKey, "Geography Key", each Text.Combine({[Region],[City]},"|"), type text)
+			in
+			    Table.Distinct(Table.SelectColumns(GeoKey, {"Geography Key","Region","City"}))

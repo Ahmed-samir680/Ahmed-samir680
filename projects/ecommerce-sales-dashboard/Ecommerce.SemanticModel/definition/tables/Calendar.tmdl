@@ -1,0 +1,66 @@
+table 'Calendar'
+	lineageTag: 9a7d61bf-17e4-52b4-b3d2-b5c877ad6382
+	dataCategory: Time
+
+	column 'Date'
+		dataType: dateTime
+		lineageTag: 8d925680-ab7f-5824-888f-6db5a2a200f8
+		summarizeBy: none
+		sourceColumn: Date
+		formatString: Short Date
+		isKey
+
+	column 'Year'
+		dataType: int64
+		lineageTag: f2ef6de4-c896-591a-94c7-85b156ae56b8
+		summarizeBy: none
+		sourceColumn: Year
+
+	column 'Quarter'
+		dataType: string
+		lineageTag: f1914200-a46a-5d9a-a7e6-d421485fe8c9
+		summarizeBy: none
+		sourceColumn: Quarter
+
+	column 'Month'
+		dataType: string
+		lineageTag: 73ef94f9-2194-5212-99f9-5f816a07aad1
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month Number'
+
+	column 'Month Number'
+		dataType: int64
+		lineageTag: f0b903b6-9d77-5a93-8420-ac0d86319a78
+		summarizeBy: none
+		sourceColumn: Month Number
+
+	column 'Year Month'
+		dataType: string
+		lineageTag: df0a995d-3b5f-5c2a-8cac-5b5077f96f7f
+		summarizeBy: none
+		sourceColumn: Year Month
+		sortByColumn: 'Year Month Sort'
+
+	column 'Year Month Sort'
+		dataType: int64
+		lineageTag: 9605b88f-80e6-533f-9b29-d4a15dfcb9c3
+		summarizeBy: none
+		sourceColumn: Year Month Sort
+
+	partition 'Calendar' = m
+		mode: import
+		source =
+			let
+			    First = Date.StartOfYear(List.Min(Sales[#"Order Date"])),
+			    Last = Date.EndOfYear(List.Max(Sales[#"Order Date"])),
+			    Dates = Table.FromList(List.Dates(First, Duration.Days(Last-First)+1, #duration(1,0,0,0)), Splitter.SplitByNothing(), {"Date"}),
+			    TypedDates = Table.TransformColumnTypes(Dates, {{"Date", type date}}),
+			    Year = Table.AddColumn(TypedDates, "Year", each Date.Year([Date]), Int64.Type),
+			    Quarter = Table.AddColumn(Year, "Quarter", each "Q" & Text.From(Date.QuarterOfYear([Date])), type text),
+			    Month = Table.AddColumn(Quarter, "Month", each Date.MonthName([Date], "en-US"), type text),
+			    MonthNo = Table.AddColumn(Month, "Month Number", each Date.Month([Date]), Int64.Type),
+			    YearMonth = Table.AddColumn(MonthNo, "Year Month", each Date.ToText([Date], "yyyy-MM"), type text),
+			    Sort = Table.AddColumn(YearMonth, "Year Month Sort", each [Year]*100+[Month Number], Int64.Type)
+			in
+			    Sort
