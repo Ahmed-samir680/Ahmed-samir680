@@ -7,11 +7,13 @@ Fourth-year Computer Science student at Zagazig University (expected June 2027),
 
 🌐 **Portfolio:** [ahmed-samir680.github.io/Ahmed-samir680](https://ahmed-samir680.github.io/Ahmed-samir680/)
 💼 **LinkedIn:** [ahmed-samir-analytic](https://www.linkedin.com/in/ahmed-samir-analytic/)
+📸 **Instagram:** [@ahmedsamir.codes](https://www.instagram.com/ahmedsamir.codes/) (Arabic tech explainers, [all posts on the portfolio](https://ahmed-samir680.github.io/Ahmed-samir680/content.html))
 
 ---
 
 ## 🎯 What I do
 - Clean and prepare messy data (Excel, CSV, Python/Pandas, Power Query)
+- Model data as a star schema and write DAX measures in Power BI
 - Write SQL over fact and dimension tables (MySQL)
 - Build Power BI and Excel dashboards with slicers and clear KPIs
 - Explain what the data showed in plain language
@@ -19,7 +21,7 @@ Fourth-year Computer Science student at Zagazig University (expected June 2027),
 ## 📈 Featured work
 | Project | What it is | Tools |
 |---|---|---|
-| **[Executive Sales Dashboard](projects/ecommerce-sales-dashboard)** (personal project) | 5,000 e-commerce orders, 533.67M sales, 79.71M profit, 14.9% margin. 4-page Power BI report with a star-schema model and DAX measures. | Power BI, DAX, Excel |
+| **[Executive Sales Dashboard](https://github.com/Ahmed-samir680/Ecommerce-Sales-Dashboard)** (personal project) | 5,000 e-commerce orders, 533.67M sales, 79.71M profit, 14.9% margin. 4-page Power BI report with a star-schema model and DAX measures. | Power BI, DAX, Star schema, Excel |
 | **[Road Traffic Accidents Analysis](https://github.com/Ahmed-samir680/Road-Traffic-Accidents-Analysis)** (team project, NTI; original [team repo](https://github.com/R0zanAmr/NTI-Road-Traffic-Accidents)) | Egypt road injuries and deaths, 2022–2025, 4-page Power BI dashboard. **My part: the SQL analysis ([SQL file](https://github.com/Ahmed-samir680/Road-Traffic-Accidents-Analysis/blob/main/sql/road_accident_analysis.sql)).** | MySQL, Power BI, Pandas, Power Query |
 | **[Secure Messaging Application](https://github.com/Ahmed-samir680/Secure-Messaging-Application)** (team project, Cryptography course) | Python/Tkinter desktop chat where messages are encrypted with AES-256-GCM, passwords are hashed with PBKDF2, and tampering with a message is detected. | Python, Tkinter, SQLite, PyCryptodome |
 | **Excel Dashboards** | Financial and Sales/Profit dashboards with slicers | Excel, Power Query, PivotCharts |
@@ -37,6 +39,7 @@ Fourth-year Computer Science student at Zagazig University (expected June 2027),
 
 ## 🎓 Training & Certificates
 - **NTI × ITIDA Data Analytics Summer Training**: 120 hours, 100% final score (Jul–Aug 2026)
+- **Software Testing** (Quizzz, Dr. Mahmmoud Mahdi): final exam 94/100, Dec 2026
 - **McKinsey.org Forward Program**: Foundational Skills, completed 10 Dec 2026 ([verify on Credly](https://www.credly.com/badges/56952cc7-7699-44e9-9f94-9ff58ecadf79/public_url))
 - Link · eYouth: Business Intelligence and Data Analysis
 - HP LIFE: Data Science and Analytics
