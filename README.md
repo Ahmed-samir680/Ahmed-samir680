@@ -34,7 +34,7 @@ Fourth-year Computer Science student at Zagazig University (expected June 2027),
 </p>
 <p>
 <img src="assets/excel-financial-dashboard.webp" width="48%" alt="Financial dashboard, Excel">
-<img src="assets/powerbi-attrition.webp" width="48%" alt="Employee attrition, Power BI">
+<img src="assets/attrition/overview.webp" width="48%" alt="Employee attrition, Power BI">
 </p>
 
 ## 🎓 Training & Certificates
